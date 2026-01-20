@@ -1,0 +1,2235 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="BMS">
+
+<title>Professional Impact of Mid-Career Team Transition</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="SCOTT_BERNARD_files/libs/clipboard/clipboard.min.js"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/popper.min.js"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="SCOTT_BERNARD_files/libs/quarto-html/anchor.min.js"></script>
+<link href="SCOTT_BERNARD_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="SCOTT_BERNARD_files/libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="SCOTT_BERNARD_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="SCOTT_BERNARD_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="SCOTT_BERNARD_files/libs/bootstrap/bootstrap-d6a003b94517c951b2d65075d42fb01b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Professional Impact of Mid-Career Team Transition</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>BMS </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Prerequisite Packages</p>
+<pre class="{bash}"><code>#| echo: false
+!pip install numpy
+!pip install pandas
+!pip install seaborn
+!pip install matplotlib
+!pip install scikit-learn</code></pre>
+<p>Prerequisite imports</p>
+<div id="7e0cbdbb" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>sns.set_theme()</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> train_test_split</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.tree <span class="im">import</span> DecisionTreeClassifier</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.metrics <span class="im">import</span> accuracy_score, confusion_matrix, classification_report</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.decomposition <span class="im">import</span> PCA</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.preprocessing <span class="im">import</span> StandardScaler</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.cluster <span class="im">import</span> KMeans</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="data-collection" class="level2">
+<h2 class="anchored" data-anchor-id="data-collection">Data Collection</h2>
+<p>Data should be saved in a directory called <code>data</code> at the same level as this notebook. If it is saved elsewhere, change <code>DATA_PATH</code>.</p>
+<p>Find this notebook’s data on Kaggle at the following link: <a href="https://www.kaggle.com/datasets/kendallgillies/nflstatistics">https://www.kaggle.com/datasets/kendallgillies/nflstatistics</a>.</p>
+<div id="fee2eeea" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>DATA_PATH <span class="op">=</span> os.path.join(os.getcwd(), <span class="st">"data"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="b193ac1e" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>spreadsheets <span class="op">=</span> [<span class="bu">dir</span> <span class="cf">for</span> <span class="bu">dir</span> <span class="kw">in</span> os.listdir(DATA_PATH) <span class="cf">if</span> <span class="st">'.csv'</span> <span class="kw">in</span> <span class="bu">dir</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="43b06d49" class="cell" data-execution_count="4">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>career_stats <span class="op">=</span> [sheet <span class="cf">for</span> sheet <span class="kw">in</span> spreadsheets <span class="cf">if</span> <span class="st">'Career'</span> <span class="kw">in</span> sheet]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="885b09cc" class="cell" data-execution_count="5">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>game_stats <span class="op">=</span> [sheet <span class="cf">for</span> sheet <span class="kw">in</span> spreadsheets <span class="cf">if</span> <span class="st">'Game'</span> <span class="kw">in</span> sheet]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="data-cleaning" class="level2">
+<h2 class="anchored" data-anchor-id="data-cleaning">Data Cleaning</h2>
+<p>Team names need to be modernized. The following group of code cells accomplishes this.</p>
+<div id="d59b35ef" class="cell" data-execution_count="6">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>buf <span class="op">=</span> [<span class="st">'Buffalo Bills'</span>, <span class="st">'Buffalo Bisons'</span>]</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>mia <span class="op">=</span> [<span class="st">'Miami Dolphins'</span>]</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>ne <span class="op">=</span> [<span class="st">'Boston Bulldogs'</span>, <span class="st">'Boston Patriots'</span>, <span class="st">'New England Patriots'</span>]</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>nyj <span class="op">=</span> [<span class="st">'New York Titans'</span>, <span class="st">'New York Jets'</span>]</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>bal <span class="op">=</span> [<span class="st">'Baltimore Ravens'</span>]</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>cin <span class="op">=</span> [<span class="st">'Cincinnati Bengals'</span>]</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>cle <span class="op">=</span> [<span class="st">'Cleveland Browns'</span>]</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>pit <span class="op">=</span> [<span class="st">'Pittsburgh Pirates'</span>, <span class="st">'Pittsburgh Steelers'</span>, <span class="st">'Phil-Pitt Combine'</span>, <span class="st">'Card-Pitt Combine'</span>] <span class="co"># The merger was their owner's idea</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>hou <span class="op">=</span> [<span class="st">'Houston Texans'</span>]</span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>ind <span class="op">=</span> [<span class="st">'Miami Seahawks'</span>, <span class="st">'Baltimore Colts'</span>, <span class="st">'Indianapolis Colts'</span>]</span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>jax <span class="op">=</span> [<span class="st">'Jacksonville Jaguars'</span>]</span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>ten <span class="op">=</span> [<span class="st">'Houston Oilers'</span>, <span class="st">'Tennessee Oilers'</span>, <span class="st">'Tennessee Titans'</span>]</span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>den <span class="op">=</span> [<span class="st">'Denver Broncos'</span>]</span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>kc <span class="op">=</span> [<span class="st">'Boston Yanks'</span>, <span class="st">'Brooklyn Dodgers'</span>, <span class="st">'Brooklyn Tigers'</span>, <span class="st">'New York Bulldogs'</span>, <span class="st">'New York Yankees'</span>, <span class="st">'New York Yanks'</span>, <span class="st">'Dallas Texans'</span>, <span class="st">'Kansas City Chiefs'</span>]</span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>lv <span class="op">=</span> [<span class="st">'Oakland Raiders'</span>, <span class="st">'Las Vegas Raiders'</span>, <span class="st">'Los Angeles Raiders'</span>]</span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>lac <span class="op">=</span> [<span class="st">'Los Angeles Chargers'</span>, <span class="st">'San Diego Chargers'</span>]</span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>dal <span class="op">=</span> [<span class="st">'Dallas Cowboys'</span>]</span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>nyg <span class="op">=</span> [<span class="st">'Detroit Wolverines'</span>, <span class="st">'New York Giants'</span>]</span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>phi <span class="op">=</span> [<span class="st">'Minneapolis Red Jackets'</span>, <span class="st">'Frankford Yellow Jackets'</span>, <span class="st">'Philadelphia Eagles'</span>]</span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>was <span class="op">=</span> [<span class="st">'Newark Tornadoes'</span>, <span class="st">'Duluth Eskimos'</span>, <span class="st">'Cleveland Indians'</span>, <span class="st">'Boston Braves'</span>, <span class="st">'Boston Redskins'</span>, <span class="st">'Washington Redskins'</span>, <span class="st">'Washington Football Team'</span>, <span class="st">'Washington Commanders'</span>]</span>
+<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a>chi <span class="op">=</span> [<span class="st">'Chicago Bears'</span>]</span>
+<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a>det <span class="op">=</span> [<span class="st">'Portsmouth Spartans'</span>, <span class="st">'Detriot Lions'</span>]</span>
+<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a>gb <span class="op">=</span> [<span class="st">'Green Bay Packers'</span>]</span>
+<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a><span class="bu">min</span> <span class="op">=</span> [<span class="st">'Minesota Vikings'</span>]</span>
+<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>atl <span class="op">=</span> [<span class="st">'Atlanta Falcons'</span>]</span>
+<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>car <span class="op">=</span> [<span class="st">'Carolina Panthers'</span>]</span>
+<span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a>no <span class="op">=</span> [<span class="st">'New Orelans Saints'</span>]</span>
+<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>tb <span class="op">=</span> [<span class="st">'Tampa Bay Buccaneers'</span>]</span>
+<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a>ari <span class="op">=</span> [<span class="st">'Chicago Cardinals'</span>, <span class="st">'St. Louis Cardinals'</span>, <span class="st">'Phoenix Cardinals'</span>, <span class="st">'Arizona Cardinals'</span>]</span>
+<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a>lar <span class="op">=</span> [<span class="st">'Los Angeles Dons'</span>, <span class="st">'Cleveland Rams'</span>, <span class="st">'Los Angeles Rams'</span>, <span class="st">'St.Louis Rams'</span>]</span>
+<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a>sf <span class="op">=</span> [<span class="st">'San Francisco 49ers'</span>]</span>
+<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a>sea <span class="op">=</span> [<span class="st">'Seattle Seahawks'</span>]</span>
+<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a>teams_hist <span class="op">=</span> {</span>
+<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>    <span class="st">"buf"</span>: buf,</span>
+<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a>    <span class="st">"mia"</span>: mia,</span>
+<span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ne"</span>: ne,</span>
+<span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>    <span class="st">"nyj"</span>: nyj,</span>
+<span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a>    <span class="st">"bal"</span>: bal,</span>
+<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>    <span class="st">"cin"</span>: cin,</span>
+<span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>    <span class="st">"cle"</span>: cle,</span>
+<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a>    <span class="st">"pit"</span>: pit,</span>
+<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>    <span class="st">"hou"</span>: hou,</span>
+<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ind"</span>: ind,</span>
+<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>    <span class="st">"jax"</span>: jax,</span>
+<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ten"</span>: ten,</span>
+<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>    <span class="st">"den"</span>: den,</span>
+<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>    <span class="st">"kc"</span>: kc,</span>
+<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lv"</span>: lv,</span>
+<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lac"</span>: lac,</span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>    <span class="st">"dal"</span>: dal,</span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>    <span class="st">"nyg"</span>: nyg,</span>
+<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>    <span class="st">"phi"</span>: phi,</span>
+<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>    <span class="st">"was"</span>: was,</span>
+<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>    <span class="st">"chi"</span>: chi,</span>
+<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>    <span class="st">"det"</span>: det,</span>
+<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>    <span class="st">"gb"</span>: gb,</span>
+<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>    <span class="st">"min"</span>: <span class="bu">min</span>,</span>
+<span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a>    <span class="st">"atl"</span>: atl,</span>
+<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>    <span class="st">"car"</span>: car,</span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>    <span class="st">"no"</span>: no,</span>
+<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>    <span class="st">"tb"</span>: tb,</span>
+<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ari"</span>: ari,</span>
+<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lar"</span>: lar,</span>
+<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>    <span class="st">"sf"</span>: sf,</span>
+<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>    <span class="st">"sea"</span>: sea</span>
+<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a>nfl_teams <span class="op">=</span> {</span>
+<span id="cb7-69"><a href="#cb7-69" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ari"</span>: <span class="st">"Arizona Cardinals"</span>,</span>
+<span id="cb7-70"><a href="#cb7-70" aria-hidden="true" tabindex="-1"></a>    <span class="st">"atl"</span>: <span class="st">"Atlanta Falcons"</span>,</span>
+<span id="cb7-71"><a href="#cb7-71" aria-hidden="true" tabindex="-1"></a>    <span class="st">"bal"</span>: <span class="st">"Baltimore Ravens"</span>,</span>
+<span id="cb7-72"><a href="#cb7-72" aria-hidden="true" tabindex="-1"></a>    <span class="st">"buf"</span>: <span class="st">"Buffalo Bills"</span>,</span>
+<span id="cb7-73"><a href="#cb7-73" aria-hidden="true" tabindex="-1"></a>    <span class="st">"car"</span>: <span class="st">"Carolina Panthers"</span>,</span>
+<span id="cb7-74"><a href="#cb7-74" aria-hidden="true" tabindex="-1"></a>    <span class="st">"chi"</span>: <span class="st">"Chicago Bears"</span>,</span>
+<span id="cb7-75"><a href="#cb7-75" aria-hidden="true" tabindex="-1"></a>    <span class="st">"cin"</span>: <span class="st">"Cincinnati Bengals"</span>,</span>
+<span id="cb7-76"><a href="#cb7-76" aria-hidden="true" tabindex="-1"></a>    <span class="st">"cle"</span>: <span class="st">"Cleveland Browns"</span>,</span>
+<span id="cb7-77"><a href="#cb7-77" aria-hidden="true" tabindex="-1"></a>    <span class="st">"dal"</span>: <span class="st">"Dallas Cowboys"</span>,</span>
+<span id="cb7-78"><a href="#cb7-78" aria-hidden="true" tabindex="-1"></a>    <span class="st">"den"</span>: <span class="st">"Denver Broncos"</span>,</span>
+<span id="cb7-79"><a href="#cb7-79" aria-hidden="true" tabindex="-1"></a>    <span class="st">"det"</span>: <span class="st">"Detroit Lions"</span>,</span>
+<span id="cb7-80"><a href="#cb7-80" aria-hidden="true" tabindex="-1"></a>    <span class="st">"gb"</span>: <span class="st">"Green Bay Packers"</span>,</span>
+<span id="cb7-81"><a href="#cb7-81" aria-hidden="true" tabindex="-1"></a>    <span class="st">"hou"</span>: <span class="st">"Houston Texans"</span>,</span>
+<span id="cb7-82"><a href="#cb7-82" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ind"</span>: <span class="st">"Indianapolis Colts"</span>,</span>
+<span id="cb7-83"><a href="#cb7-83" aria-hidden="true" tabindex="-1"></a>    <span class="st">"jax"</span>: <span class="st">"Jacksonville Jaguars"</span>,</span>
+<span id="cb7-84"><a href="#cb7-84" aria-hidden="true" tabindex="-1"></a>    <span class="st">"kc"</span>: <span class="st">"Kansas City Chiefs"</span>,</span>
+<span id="cb7-85"><a href="#cb7-85" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lv"</span>: <span class="st">"Las Vegas Raiders"</span>,</span>
+<span id="cb7-86"><a href="#cb7-86" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lac"</span>: <span class="st">"Los Angeles Chargers"</span>,</span>
+<span id="cb7-87"><a href="#cb7-87" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lar"</span>: <span class="st">"Los Angeles Rams"</span>,</span>
+<span id="cb7-88"><a href="#cb7-88" aria-hidden="true" tabindex="-1"></a>    <span class="st">"mia"</span>: <span class="st">"Miami Dolphins"</span>,</span>
+<span id="cb7-89"><a href="#cb7-89" aria-hidden="true" tabindex="-1"></a>    <span class="st">"min"</span>: <span class="st">"Minnesota Vikings"</span>,</span>
+<span id="cb7-90"><a href="#cb7-90" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ne"</span>: <span class="st">"New England Patriots"</span>,</span>
+<span id="cb7-91"><a href="#cb7-91" aria-hidden="true" tabindex="-1"></a>    <span class="st">"no"</span>: <span class="st">"New Orleans Saints"</span>,</span>
+<span id="cb7-92"><a href="#cb7-92" aria-hidden="true" tabindex="-1"></a>    <span class="st">"nyg"</span>: <span class="st">"New York Giants"</span>,</span>
+<span id="cb7-93"><a href="#cb7-93" aria-hidden="true" tabindex="-1"></a>    <span class="st">"nyj"</span>: <span class="st">"New York Jets"</span>,</span>
+<span id="cb7-94"><a href="#cb7-94" aria-hidden="true" tabindex="-1"></a>    <span class="st">"phi"</span>: <span class="st">"Philadelphia Eagles"</span>,</span>
+<span id="cb7-95"><a href="#cb7-95" aria-hidden="true" tabindex="-1"></a>    <span class="st">"pit"</span>: <span class="st">"Pittsburgh Steelers"</span>,</span>
+<span id="cb7-96"><a href="#cb7-96" aria-hidden="true" tabindex="-1"></a>    <span class="st">"sea"</span>: <span class="st">"Seattle Seahawks"</span>,</span>
+<span id="cb7-97"><a href="#cb7-97" aria-hidden="true" tabindex="-1"></a>    <span class="st">"sf"</span>: <span class="st">"San Francisco 49ers"</span>,</span>
+<span id="cb7-98"><a href="#cb7-98" aria-hidden="true" tabindex="-1"></a>    <span class="st">"tb"</span>: <span class="st">"Tampa Bay Buccaneers"</span>,</span>
+<span id="cb7-99"><a href="#cb7-99" aria-hidden="true" tabindex="-1"></a>    <span class="st">"ten"</span>: <span class="st">"Tennessee Titans"</span>,</span>
+<span id="cb7-100"><a href="#cb7-100" aria-hidden="true" tabindex="-1"></a>    <span class="st">"was"</span>: <span class="st">"Washington Commanders"</span></span>
+<span id="cb7-101"><a href="#cb7-101" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb7-102"><a href="#cb7-102" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-103"><a href="#cb7-103" aria-hidden="true" tabindex="-1"></a><span class="co"># folded/defunct teams</span></span>
+<span id="cb7-104"><a href="#cb7-104" aria-hidden="true" tabindex="-1"></a>rii <span class="op">=</span> [<span class="st">'Rock Island Independents'</span>]</span>
+<span id="cb7-105"><a href="#cb7-105" aria-hidden="true" tabindex="-1"></a><span class="bu">chr</span> <span class="op">=</span> [<span class="st">'Chicago Rockets'</span>]</span>
+<span id="cb7-106"><a href="#cb7-106" aria-hidden="true" tabindex="-1"></a>psr <span class="op">=</span> [<span class="st">'Providence Steam Roller'</span>]</span>
+<span id="cb7-107"><a href="#cb7-107" aria-hidden="true" tabindex="-1"></a>slg <span class="op">=</span> [<span class="st">'Cincinnati Reds'</span>, <span class="st">'St. Louis Gunners'</span>]</span>
+<span id="cb7-108"><a href="#cb7-108" aria-hidden="true" tabindex="-1"></a>sis <span class="op">=</span> [<span class="st">'Staten Island Stapletons'</span>]</span>
+<span id="cb7-109"><a href="#cb7-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-110"><a href="#cb7-110" aria-hidden="true" tabindex="-1"></a>defunct <span class="op">=</span> {</span>
+<span id="cb7-111"><a href="#cb7-111" aria-hidden="true" tabindex="-1"></a>    <span class="st">"rii"</span>: rii,</span>
+<span id="cb7-112"><a href="#cb7-112" aria-hidden="true" tabindex="-1"></a>    <span class="st">"chr"</span>: <span class="bu">chr</span>,</span>
+<span id="cb7-113"><a href="#cb7-113" aria-hidden="true" tabindex="-1"></a>    <span class="st">"psr"</span>: psr,</span>
+<span id="cb7-114"><a href="#cb7-114" aria-hidden="true" tabindex="-1"></a>    <span class="st">"slg"</span>: slg,</span>
+<span id="cb7-115"><a href="#cb7-115" aria-hidden="true" tabindex="-1"></a>    <span class="st">"sis"</span>: sis</span>
+<span id="cb7-116"><a href="#cb7-116" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="84b89882" class="cell" data-execution_count="7">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> modernize(team):</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name, hist <span class="kw">in</span> teams_hist.items():</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> team <span class="kw">in</span> hist:</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> nfl_teams[name]</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name, hist <span class="kw">in</span> defunct.items():</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> team <span class="kw">in</span> hist:</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> pd.NA</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> team</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>This function applies the modernization function to the given DataFrame, then computes the number of teams a player has played for. Once it has that number, it creates a boolean column, <code>Transferred</code>, which marks players that have played for more than one team as <code>True</code> and <code>False</code> otherwise.</p>
+<div id="77020b80" class="cell" data-execution_count="8">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> clean_career_stats(df: pd.DataFrame):</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"Modify the provided DataFrame to include columns which will be used for analysis."</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Update all team names to modern-day names</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Team'</span>] <span class="op">=</span> df[<span class="st">'Team'</span>].<span class="bu">apply</span>(modernize)</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.dropna(subset<span class="op">=</span>[<span class="st">'Team'</span>])</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create a new column incicating the number of years a player played</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    yrs_played <span class="op">=</span> df[<span class="st">'Player Id'</span>].value_counts().rename(<span class="st">'Years Played'</span>)</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.join(yrs_played, on<span class="op">=</span><span class="st">'Player Id'</span>)</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create a new column indicating the number of teams a player played for</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    num_teams <span class="op">=</span> df.groupby(<span class="st">'Player Id'</span>)[<span class="st">'Team'</span>].nunique().rename(<span class="st">'Number Teams'</span>)</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.join(num_teams, on<span class="op">=</span><span class="st">'Player Id'</span>)</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create a boolean column indicating whether the number of teams they played on is 1 or &gt;1</span></span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Transferred'</span>] <span class="op">=</span> df[<span class="st">'Number Teams'</span>] <span class="op">&gt;</span> <span class="dv">1</span></span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> df</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>This cell combines all the players from each career statistics sheet, preparing the data in a format which can answer the following research question.</p>
+<div id="148c1972" class="cell" data-execution_count="9">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>combined_career <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">"Basic_Stats.csv"</span>))[[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>]]</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>combined_career[[<span class="st">'Years Played'</span>, <span class="st">'Number Teams'</span>]] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>combined_career[<span class="st">'Transferred'</span>] <span class="op">=</span> <span class="va">False</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> sheet <span class="kw">in</span> career_stats:</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, sheet))</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> clean_career_stats(df)</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>    combined_career <span class="op">=</span> pd.concat([combined_career, df[[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>, <span class="st">'Team'</span>, <span class="st">'Years Played'</span>, <span class="st">'Number Teams'</span>, <span class="st">'Transferred'</span>]]])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="data-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="data-analysis">Data Analysis</h2>
+<section id="overall-summary" class="level3">
+<h3 class="anchored" data-anchor-id="overall-summary">Overall Summary</h3>
+<p>The data analysis will focus on the Basic_Stats.csv sheet because every sheet in the dataset relates back to each individual player. This sheet is the most concise sheet to analyze because it does have duplicate players. An additional motivation for choosing this sheet relates back to the original research questions, which are all centered around the players as individuals, and not primarily focused on figuring out specific statistics which makes any given player more or less likely to be involved in a transaction.</p>
+<div id="bbdfc7cd" class="cell" data-execution_count="10">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>basic <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Basic_Stats.csv'</span>))</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>basic.info()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>&lt;class 'pandas.core.frame.DataFrame'&gt;
+RangeIndex: 17172 entries, 0 to 17171
+Data columns (total 16 columns):
+ #   Column                Non-Null Count  Dtype  
+---  ------                --------------  -----  
+ 0   Age                   13504 non-null  float64
+ 1   Birth Place           14794 non-null  object 
+ 2   Birthday              16835 non-null  object 
+ 3   College               17133 non-null  object 
+ 4   Current Status        17172 non-null  object 
+ 5   Current Team          3096 non-null   object 
+ 6   Experience            17133 non-null  object 
+ 7   Height (inches)       17026 non-null  float64
+ 8   High School           2514 non-null   object 
+ 9   High School Location  2510 non-null   object 
+ 10  Name                  17172 non-null  object 
+ 11  Number                1708 non-null   float64
+ 12  Player Id             17172 non-null  object 
+ 13  Position              3096 non-null   object 
+ 14  Weight (lbs)          17121 non-null  float64
+ 15  Years Played          14076 non-null  object 
+dtypes: float64(4), object(12)
+memory usage: 2.1+ MB</code></pre>
+</div>
+</div>
+<p>This output shows the sixteen columns of the dataframe, with age, height, and weight, all of numeric type. The Years Played column is originally an object but was cleaned and converted to an integer for ease of use. Every other column is a string value, depicting a name of a person or location. Figure 1 shows further information about the numeric columns of the dataset.</p>
+<div id="10b91cf0" class="cell" data-execution_count="11">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>basic.describe()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="11">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Age</th>
+<th data-quarto-table-cell-role="th">Height (inches)</th>
+<th data-quarto-table-cell-role="th">Number</th>
+<th data-quarto-table-cell-role="th">Weight (lbs)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">count</th>
+<td>13504.000000</td>
+<td>17026.000000</td>
+<td>1708.000000</td>
+<td>17121.000000</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">mean</th>
+<td>43.839307</td>
+<td>73.508399</td>
+<td>51.771077</td>
+<td>229.220665</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">std</th>
+<td>34.133513</td>
+<td>2.577632</td>
+<td>28.497726</td>
+<td>42.732732</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">min</th>
+<td>19.000000</td>
+<td>61.000000</td>
+<td>1.000000</td>
+<td>1.000000</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">25%</th>
+<td>28.000000</td>
+<td>72.000000</td>
+<td>26.000000</td>
+<td>195.000000</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">50%</th>
+<td>39.000000</td>
+<td>74.000000</td>
+<td>52.000000</td>
+<td>220.000000</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">75%</th>
+<td>55.000000</td>
+<td>75.000000</td>
+<td>77.000000</td>
+<td>255.000000</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">max</th>
+<td>2017.000000</td>
+<td>82.000000</td>
+<td>99.000000</td>
+<td>375.000000</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<p>As with all data, there are some values which are outliers and need to be handled to derive meaningful insights. Those outliers will be handled accordingly with the following code.</p>
+<div id="a3580bc9" class="cell" data-execution_count="12">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>basic <span class="op">=</span> basic[basic[<span class="st">'Age'</span>] <span class="op">&lt;=</span> <span class="dv">200</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="group-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="group-analysis">Group Analysis</h3>
+<p>The grouping which will be used throughout this paper is grouping players by the position they play. The primary motivation behind this decision comes from the fact that each position on a NFL football team is vastly different from every other one, and every position has unique requirements and constraints. To illustrate the impact a player’s position has on their biometrics, Figure 2 groups each player by their position and shows the mean value of each attribute.</p>
+<div id="c7e8b783" class="cell" data-execution_count="13">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>std_by_pos <span class="op">=</span> basic[[<span class="st">'Position'</span>, <span class="st">'Age'</span>, <span class="st">'Height (inches)'</span>, <span class="st">'Weight (lbs)'</span>]].groupby([<span class="st">'Position'</span>]).std()</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">20</span>, <span class="dv">5</span>))</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, col <span class="kw">in</span> <span class="bu">enumerate</span>(std_by_pos.columns):</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>    axes[idx].bar(std_by_pos.index, std_by_pos[col], color<span class="op">=</span><span class="st">'steelblue'</span>, alpha<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_title(<span class="ss">f'Std Dev of </span><span class="sc">{</span>col<span class="sc">}</span><span class="ss">'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_xlabel(<span class="st">'Position'</span>)</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_ylabel(<span class="st">'Standard Deviation'</span>)</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>    axes[idx].tick_params(axis<span class="op">=</span><span class="st">'x'</span>, rotation<span class="op">=</span><span class="dv">45</span>)</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-14-output-1.png" width="1904" height="463" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="311f1a70" class="cell" data-execution_count="14">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>mean_by_pos <span class="op">=</span> basic[[<span class="st">'Position'</span>, <span class="st">'Age'</span>, <span class="st">'Height (inches)'</span>, <span class="st">'Weight (lbs)'</span>]].groupby([<span class="st">'Position'</span>]).mean()</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">20</span>, <span class="dv">5</span>))</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, col <span class="kw">in</span> <span class="bu">enumerate</span>(mean_by_pos.columns):</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    axes[idx].bar(mean_by_pos.index, mean_by_pos[col], color<span class="op">=</span><span class="st">'steelblue'</span>, alpha<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_title(<span class="ss">f'Mean </span><span class="sc">{</span>col<span class="sc">}</span><span class="ss">'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_xlabel(<span class="st">'Position'</span>)</span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_ylabel(<span class="st">'Mean'</span>)</span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>    axes[idx].tick_params(axis<span class="op">=</span><span class="st">'x'</span>, rotation<span class="op">=</span><span class="dv">45</span>)</span>
+<span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-15-output-1.png" width="1904" height="463" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Figure 3 groups each player by position and graphs a kernel density estimate plot for the occurrences of each player’s weight.</p>
+<div id="f3b01d20" class="cell" data-execution_count="15">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>groups <span class="op">=</span> basic.groupby(<span class="st">'Position'</span>)[<span class="st">'Weight (lbs)'</span>]</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="dv">7</span>))</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> pos, weights <span class="kw">in</span> groups:</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    sns.kdeplot(weights, fill<span class="op">=</span><span class="va">False</span>, ax<span class="op">=</span>ax)</span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Get the last plotted line</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>    last_line <span class="op">=</span> ax.get_lines()[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>    xdata <span class="op">=</span> last_line.get_xdata()</span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>    ydata <span class="op">=</span> last_line.get_ydata()</span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Find the peak and add label there</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>    max_idx <span class="op">=</span> ydata.argmax()</span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>    ax.text(xdata[max_idx], ydata[max_idx], pos, </span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>            verticalalignment<span class="op">=</span><span class="st">'bottom'</span>, fontsize<span class="op">=</span><span class="dv">9</span>, </span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>            bbox<span class="op">=</span><span class="bu">dict</span>(boxstyle<span class="op">=</span><span class="st">'round,pad=0.3'</span>, facecolor<span class="op">=</span><span class="st">'white'</span>, alpha<span class="op">=</span><span class="fl">0.7</span>))</span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">'Weight (lbs)'</span>)</span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">'Density'</span>)</span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/1559224731.py:6: UserWarning:
+
+Dataset has 0 variance; skipping density estimate. Pass `warn_singular=False` to disable this warning.
+</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-16-output-2.png" width="1136" height="656" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="time-series-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="time-series-analysis">Time Series Analysis</h3>
+<p>A common observation about the game of football is that trends change over time. As athletes grow their skills, strength coaches train them harder, position coaches conjure more elaborate schemes and plays, and as the rules of the game evolve, trends in specific metrics can be seen throughout the league’s storied history. To explore statistics regarding on-field decisions, two new dataframes will have to be created. The files Game_Logs_Runningback.csv and Game_Logs_Quarterback.csv are converted to dataframes, and analyzed for attempted plays. An attempted play is evidence that a player or coach decided to pursue a certain approach for scoring, regardless of outcome. Over time, many analysts have noticed that modern-day quarterbacks are initiating passes at an increasing rate, while attempted rushes on the ground are falling. While there are a myriad of supposed reasons explaining these trends, the only relevant fact for this paper is the existence of these trends. Figure 4 shows two statistics which have been impacted by changing trends: attempted passes and attempted rushes.</p>
+<div id="d8ce8a21" class="cell" data-execution_count="16">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>passing <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Passing.csv'</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="72ec5da2" class="cell" data-execution_count="17">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>passing[<span class="st">'Passes Attempted'</span>] <span class="op">=</span> passing[<span class="st">'Passes Attempted'</span>].replace(<span class="st">'--'</span>, pd.NA)</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>passing[<span class="st">'Passes Attempted'</span>] <span class="op">=</span> pd.to_numeric(passing[<span class="st">'Passes Attempted'</span>], errors<span class="op">=</span><span class="st">'coerce'</span>)</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>passing <span class="op">=</span> passing.dropna(subset<span class="op">=</span>[<span class="st">'Passes Attempted'</span>])</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>passing[<span class="st">'Passes Attempted'</span>] <span class="op">=</span> passing[<span class="st">'Passes Attempted'</span>].astype(<span class="bu">int</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="8d9162e9" class="cell" data-execution_count="18">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>groups <span class="op">=</span> passing.groupby(<span class="st">'Year'</span>)[<span class="st">'Passes Attempted'</span>].mean()</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>plt.plot(groups)</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">"Average Number of Passes Attempted Over Time"</span>)</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"Year"</span>)</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"Average Number of Passes Attempted"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="18">
+<pre><code>Text(0, 0.5, 'Average Number of Passes Attempted')</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-19-output-2.png" width="611" height="455" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="c789cdff" class="cell" data-execution_count="19">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>rushing <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Runningback.csv'</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="89162de0" class="cell" data-execution_count="20">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>rushing[<span class="st">'Rushing Attempts'</span>] <span class="op">=</span> rushing[<span class="st">'Rushing Attempts'</span>].replace(<span class="st">'--'</span>, pd.NA)</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>rushing[<span class="st">'Rushing Attempts'</span>] <span class="op">=</span> pd.to_numeric(rushing[<span class="st">'Rushing Attempts'</span>], errors<span class="op">=</span><span class="st">'coerce'</span>)</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>rushing <span class="op">=</span> rushing.dropna(subset<span class="op">=</span>[<span class="st">'Rushing Attempts'</span>])</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>rushing[<span class="st">'Rushing Attempts'</span>] <span class="op">=</span> rushing[<span class="st">'Rushing Attempts'</span>].astype(<span class="bu">int</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="713d625a" class="cell" data-execution_count="21">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>groups <span class="op">=</span> rushing.groupby(<span class="st">'Year'</span>)[<span class="st">'Rushing Attempts'</span>].mean()</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>plt.plot(groups)</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">"Average Number of Rushing Attempts Over Time"</span>)</span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"Year"</span>)</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"Average Number of Rushing Attempts"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="21">
+<pre><code>Text(0, 0.5, 'Average Number of Rushing Attempts')</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-22-output-2.png" width="601" height="455" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="visualization-of-distributions" class="level3">
+<h3 class="anchored" data-anchor-id="visualization-of-distributions">Visualization of Distributions</h3>
+<p>To get a comprehensive understanding of the numeric variables of a dataset, several tools are available for developers to easily visualize these relationships. In as few as two lines of Python, we read a .csv file and saved it as a pandas dataframe, then graphed each numeric variable with respect to every other numeric variable. In the case a variable is plotted against itself (along the main diagonal), a histogram is plotted. Figure 5 shows the pairplot for the Basic_Stats.csv file.</p>
+<div id="c5ed04c2" class="cell" data-execution_count="22">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>sns.pairplot(basic.drop(columns<span class="op">=</span>[<span class="st">'Number'</span>]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-23-output-1.png" width="708" height="708" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="research-question-3-how-does-transitioning-teams-impact-the-length-of-a-players-career-as-a-professional-athlete" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-3-how-does-transitioning-teams-impact-the-length-of-a-players-career-as-a-professional-athlete">Research Question 3: How does transitioning teams impact the length of a player’s career as a professional athlete?</h3>
+<p>Discussion regarding player trades up to this point have been optimistic for the player, there is another group of “veterans” who have been in the league for a considerable number of years (the number varies by position), who go from team to team as they age and their professional career sunsets. While this trend is most prominent amongst athletes who play the quarterback position, it can be seen across every position on both offense and defense. Similar to the previous questions, there have not been many efforts to quantify how much longer a player remains in the NFL if they decide to move to various teams, instead of staying with one team.</p>
+<div id="d9b0f9ae" class="cell" data-execution_count="23">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>C_career,CB_career,DB_career,DE_career,DL_career,DT_career,FB_career,FS_career,G_career,ILB_career,K_career,LB_career,LS_career,MLB_career,NT_career,OG_career,OL_career,OLB_career,OT_career,P_career,QB_career,RB_career,SAF_career,SS_career,T_career,TE_career,WR_career <span class="op">=</span> combined_career.groupby(<span class="st">'Position'</span>)</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>pos_career <span class="op">=</span> [C_career,CB_career,DB_career,DE_career,DL_career,DT_career,FB_career,FS_career,G_career,ILB_career,K_career,LB_career,LS_career,MLB_career,NT_career,OG_career,OL_career,OLB_career,OT_career,P_career,QB_career,RB_career,SAF_career,SS_career,T_career,TE_career,WR_career]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>This function displays plots that answer RQ 3.</p>
+<div id="ac9ffbf7" class="cell" data-execution_count="24">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_rq3(df, position<span class="op">=</span><span class="st">""</span>, ax<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> ax <span class="kw">is</span> <span class="va">None</span>:</span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>        ax <span class="op">=</span> plt.gca()</span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>    sns.boxplot(df, x<span class="op">=</span><span class="st">'Transferred'</span>, y<span class="op">=</span><span class="st">'Years Played'</span>, ax<span class="op">=</span>ax)</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>    ax.set_title(position)</span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">'Player Involved in a Transaction'</span>)</span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>    ax.set_ylabel(<span class="st">'Length of Career (years)'</span>)</span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ax</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="6f6fec5c" class="cell" data-execution_count="25">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">5</span>,<span class="dv">6</span>, figsize<span class="op">=</span>(<span class="dv">18</span>,<span class="dv">12</span>), sharey<span class="op">=</span><span class="va">True</span> ,sharex<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>axs <span class="op">=</span> axs.flatten()</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, (pos, pos_df) <span class="kw">in</span> <span class="bu">enumerate</span>(pos_career):</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>    plot_rq3(pos_df, pos, axs[idx])</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> idx <span class="op">%</span> <span class="dv">6</span> <span class="op">!=</span> <span class="dv">0</span>:</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>        axs[idx].set_ylabel(<span class="st">""</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-26-output-1.png" width="1407" height="972" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The following dataframe shows the differences between the means of every boxplot.</p>
+<div id="1e7f95bb" class="cell" data-execution_count="26">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>pos_yrs_df <span class="op">=</span> combined_career.groupby([<span class="st">'Position'</span>, <span class="st">'Transferred'</span>])[<span class="st">'Years Played'</span>].mean().unstack()</span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>pos_yrs_df[<span class="st">'diff'</span>] <span class="op">=</span> pos_yrs_df[<span class="va">True</span>] <span class="op">-</span> pos_yrs_df[<span class="va">False</span>]</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots()</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>pos_yrs_df[<span class="st">'diff'</span>].sort_values().plot(kind<span class="op">=</span><span class="st">'barh'</span>, ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'steelblue'</span>)</span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">'Difference in Years Played (Transferred - Not Transferred)'</span>)</span>
+<span id="cb31-7"><a href="#cb31-7" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">'Position'</span>)</span>
+<span id="cb31-8"><a href="#cb31-8" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">'Impact of Team Transition on Career Length by Position'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb31-9"><a href="#cb31-9" aria-hidden="true" tabindex="-1"></a>ax.axvline(x<span class="op">=</span><span class="dv">0</span>, color<span class="op">=</span><span class="st">'red'</span>, linestyle<span class="op">=</span><span class="st">'--'</span>, linewidth<span class="op">=</span><span class="dv">1</span>, alpha<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb31-10"><a href="#cb31-10" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb31-11"><a href="#cb31-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-27-output-1.png" width="656" height="463" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="research-questions-1-and-2" class="level3">
+<h3 class="anchored" data-anchor-id="research-questions-1-and-2">Research Questions 1 and 2</h3>
+<p>These two questions are combined because after answering RQ1, it was trivial to answer RQ2. The only necessary modification to the code was to change the column header from the attribute representing the numer of regular season games started to the attribute representing the number of postseason games started. In this section, the same code will answer both questions.</p>
+<p>To answer RQ1 and RQ2, we can use Game_Logs data to see how many games each player has played in throughout their career. The simplest way to visualize the relationship between the number of games a player has participated in, and whether they have been traded to another team is a boxplot. Figure 6 shows two differences, one is the difference between the number of regular season games started between players who have (not) played for more than one team. The other is the difference between the number of postseason games started between players who have (not) played for more than one team. These results suggest that playing for more than one team throughout one’s NFL career has a positive impact on the number of games a player. This supports the theory that when a player gets traded to a new team, the new team has a specific need which is ready to be filled by the incoming player. However, this is not necessarily true for the number of postseason games a player plays. One potential explanation for this discrepancy could come from the fact that multiple aspects of a team need to be strong to be successful in the postseason, and it’s very unlikely a single player acquisition will determine whether a team wins a super bowl or not.</p>
+<section id="research-question-1-how-does-transitioning-teams-impact-the-number-of-games-a-player-starts" class="level4">
+<h4 class="anchored" data-anchor-id="research-question-1-how-does-transitioning-teams-impact-the-number-of-games-a-player-starts">Research Question 1: How does transitioning teams impact the number of games a player starts?</h4>
+<p>Teams frequently find themselves in the position of having a specific skill or position which they feel their current roster cannot fulfill to a satisfactory degree. To acquire a player currently rostered on another team, a significant upfront investment is typically made, as the trade is actively removing talent from another team. However, teams have other motivations for making an acquisition, from bolstering their supporting lineup of players (in case their flagship or starting player gets injured) to taking advantage of a lucky opportunity. Anecdotal evidence suggests that players have a more impactful role on their new teams, but not many analysts have quantified this impact.</p>
+</section>
+<section id="research-question-2-how-does-transitioning-teams-impact-the-number-of-seasons-a-player-plays-in-the-post-season" class="level4">
+<h4 class="anchored" data-anchor-id="research-question-2-how-does-transitioning-teams-impact-the-number-of-seasons-a-player-plays-in-the-post-season">Research Question 2: How does transitioning teams impact the number of seasons a player plays in the post-season?</h4>
+<p>Teams occasionally find themselves in a scenario where they possess all the talented players and intelligent coaches they need to win the super bowl, less one or two people. Some teams might look at their circumstances and realize that they won’t have many opportunities in the future to try to win the super bowl with the same team, mainly due to contract expiration dates and the league-standard salary cap. In these scenarios, teams may heavily invest in a player or two as part of their “all-in year”, sacrificing future prospects and talent acquisition in hopes of getting the payoff of winning the super bowl that year. While some recent transactions amongst teams have put this impact on full display, most transactions are largely inconsequential to a team’s overall performance.</p>
+<div id="8c6791b4" class="cell" data-execution_count="27">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> clean_game_stats(df: pd.DataFrame):</span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Games Started'</span>] <span class="op">=</span> df[<span class="st">'Games Started'</span>].replace(<span class="st">"--"</span>, pd.NA)</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.dropna(subset<span class="op">=</span>[<span class="st">'Games Started'</span>])</span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Games Started'</span>] <span class="op">=</span> df[<span class="st">'Games Started'</span>].<span class="bu">apply</span>(<span class="kw">lambda</span> x: <span class="bu">bool</span>(<span class="bu">int</span>(x)))</span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>    num_games_started <span class="op">=</span> df.groupby(<span class="st">'Player Id'</span>)[<span class="st">'Games Started'</span>].<span class="bu">sum</span>().rename(<span class="st">'Num Games Started'</span>)</span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.join(num_games_started, on<span class="op">=</span><span class="st">'Player Id'</span>)</span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Is Postseason'</span>] <span class="op">=</span> df[<span class="st">'Season'</span>].<span class="bu">apply</span>(<span class="kw">lambda</span> x: x <span class="op">==</span> <span class="st">'Postseason'</span>)</span>
+<span id="cb32-8"><a href="#cb32-8" aria-hidden="true" tabindex="-1"></a>    num_postseason <span class="op">=</span> df.groupby(<span class="st">'Player Id'</span>)[<span class="st">'Is Postseason'</span>].<span class="bu">sum</span>().rename(<span class="st">'Num Postseason'</span>)</span>
+<span id="cb32-9"><a href="#cb32-9" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.join(num_postseason, on<span class="op">=</span><span class="st">'Player Id'</span>)</span>
+<span id="cb32-10"><a href="#cb32-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> df</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="cd87f71a" class="cell" data-execution_count="28">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>combined_game <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">"Basic_Stats.csv"</span>))[[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>]]</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>combined_game[[<span class="st">'Games Started'</span>, <span class="st">'Num Games Started'</span>]] <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> sheet <span class="kw">in</span> game_stats:</span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, sheet))</span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> clean_game_stats(df)</span>
+<span id="cb33-6"><a href="#cb33-6" aria-hidden="true" tabindex="-1"></a>    combined_game <span class="op">=</span> pd.concat([combined_game, df[[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>, <span class="st">'Games Started'</span>, <span class="st">'Num Games Started'</span>, <span class="st">'Is Postseason'</span>, <span class="st">'Num Postseason'</span>]]])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+/var/folders/lm/1b6g2_5j72j1h3qmrgj124dh0000gn/T/ipykernel_87772/3186205915.py:4: SettingWithCopyWarning:
+
+
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+</code></pre>
+</div>
+</div>
+<div id="1c893403" class="cell" data-execution_count="29">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>C_game,CB_game,DB_game,DE_game,DL_game,DT_game,FB_game,FS_game,G_game,ILB_game,K_game,LB_game,LS_game,MLB_game,NT_game,OG_game,OL_game,OLB_game,OT_game,P_game,QB_game,RB_game,SAF_game,SS_game,T_game,TE_game,WR_game <span class="op">=</span> combined_game.groupby(<span class="st">'Position'</span>)</span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>pos_game <span class="op">=</span> [C_game,CB_game,DB_game,DE_game,DL_game,DT_game,FB_game,FS_game,G_game,ILB_game,K_game,LB_game,LS_game,MLB_game,NT_game,OG_game,OL_game,OLB_game,OT_game,P_game,QB_game,RB_game,SAF_game,SS_game,T_game,TE_game,WR_game]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="ca7d353f" class="cell" data-execution_count="30">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_rq1(df, pos, ax<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> ax <span class="kw">is</span> <span class="va">None</span>:</span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>        ax <span class="op">=</span> plt.gca()</span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Player Id'</span>] <span class="op">=</span> df[<span class="st">'Player Id'</span>].astype(<span class="bu">str</span>)</span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a>    combined_career[<span class="st">'Player Id'</span>] <span class="op">=</span> combined_career[<span class="st">'Player Id'</span>].astype(<span class="bu">str</span>)</span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a>    game_started <span class="op">=</span> df.merge(</span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a>        combined_career[[<span class="st">'Player Id'</span>, <span class="st">'Transferred'</span>]],</span>
+<span id="cb36-9"><a href="#cb36-9" aria-hidden="true" tabindex="-1"></a>        on<span class="op">=</span><span class="st">'Player Id'</span>,</span>
+<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>        how<span class="op">=</span><span class="st">'left'</span></span>
+<span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb36-12"><a href="#cb36-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a>    sns.boxplot(game_started, x<span class="op">=</span><span class="st">'Transferred'</span>, y<span class="op">=</span><span class="st">'Num Games Started'</span>, ax<span class="op">=</span>ax)</span>
+<span id="cb36-14"><a href="#cb36-14" aria-hidden="true" tabindex="-1"></a>    ax.set_title(<span class="ss">f'Regular Games as </span><span class="sc">{</span>pos<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb36-15"><a href="#cb36-15" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">'Player Involved in a Transaction'</span>)</span>
+<span id="cb36-16"><a href="#cb36-16" aria-hidden="true" tabindex="-1"></a>    ax.set_ylabel(<span class="st">'Number of Games Started'</span>)</span>
+<span id="cb36-17"><a href="#cb36-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-18"><a href="#cb36-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ax</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="8b9c37e1" class="cell" data-execution_count="31">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_rq2(df, pos, ax<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> ax <span class="kw">is</span> <span class="va">None</span>:</span>
+<span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a>        ax <span class="op">=</span> plt.gca()</span>
+<span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a>    df[<span class="st">'Player Id'</span>] <span class="op">=</span> df[<span class="st">'Player Id'</span>].astype(<span class="bu">str</span>)</span>
+<span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a>    combined_career[<span class="st">'Player Id'</span>] <span class="op">=</span> combined_career[<span class="st">'Player Id'</span>].astype(<span class="bu">str</span>)</span>
+<span id="cb37-7"><a href="#cb37-7" aria-hidden="true" tabindex="-1"></a>    game_started <span class="op">=</span> df.merge(</span>
+<span id="cb37-8"><a href="#cb37-8" aria-hidden="true" tabindex="-1"></a>        combined_career[[<span class="st">'Player Id'</span>, <span class="st">'Transferred'</span>]],</span>
+<span id="cb37-9"><a href="#cb37-9" aria-hidden="true" tabindex="-1"></a>        on<span class="op">=</span><span class="st">'Player Id'</span>,</span>
+<span id="cb37-10"><a href="#cb37-10" aria-hidden="true" tabindex="-1"></a>        how<span class="op">=</span><span class="st">'left'</span></span>
+<span id="cb37-11"><a href="#cb37-11" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb37-12"><a href="#cb37-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-13"><a href="#cb37-13" aria-hidden="true" tabindex="-1"></a>    sns.boxplot(game_started, x<span class="op">=</span><span class="st">'Transferred'</span>, y<span class="op">=</span><span class="st">'Num Postseason'</span>, ax<span class="op">=</span>ax)</span>
+<span id="cb37-14"><a href="#cb37-14" aria-hidden="true" tabindex="-1"></a>    ax.set_title(<span class="ss">f'Postseason Games as </span><span class="sc">{</span>pos<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb37-15"><a href="#cb37-15" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">'Player Involved in a Transaction'</span>)</span>
+<span id="cb37-16"><a href="#cb37-16" aria-hidden="true" tabindex="-1"></a>    ax.set_ylabel(<span class="st">'Number of Postseason Games Played'</span>)</span>
+<span id="cb37-17"><a href="#cb37-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-18"><a href="#cb37-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ax</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>The <code>DL</code> position is ommitted due to the lack of necessary data to make proper analysis.</p>
+<div id="974c97dc" class="cell" data-execution_count="32">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>positions <span class="op">=</span> [(pos, df) <span class="cf">for</span> pos, df <span class="kw">in</span> pos_game <span class="cf">if</span> pos <span class="op">!=</span> <span class="st">"DL"</span>]</span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>fig1, axs1 <span class="op">=</span> plt.subplots(<span class="dv">5</span>, <span class="dv">6</span>, figsize<span class="op">=</span>(<span class="dv">18</span>, <span class="dv">12</span>), sharey<span class="op">=</span><span class="va">True</span>, sharex<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>axs1 <span class="op">=</span> axs1.flatten()</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, (pos, pos_df) <span class="kw">in</span> <span class="bu">enumerate</span>(positions):</span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a>    plot_rq1(pos_df, pos, ax<span class="op">=</span>axs1[idx])</span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-33-output-1.png" width="1712" height="1136" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="d1043260" class="cell" data-execution_count="33">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>positions <span class="op">=</span> [(pos, df) <span class="cf">for</span> pos, df <span class="kw">in</span> pos_game <span class="cf">if</span> pos <span class="op">!=</span> <span class="st">"DL"</span>]</span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>fig2, axs2 <span class="op">=</span> plt.subplots(<span class="dv">5</span>, <span class="dv">6</span>, figsize<span class="op">=</span>(<span class="dv">18</span>, <span class="dv">12</span>), sharey<span class="op">=</span><span class="va">True</span>, sharex<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>axs2 <span class="op">=</span> axs2.flatten()</span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, (pos, pos_df) <span class="kw">in</span> <span class="bu">enumerate</span>(positions):</span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a>    plot_rq2(pos_df, pos, ax<span class="op">=</span>axs2[idx])</span>
+<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-34-output-1.png" width="1712" height="1136" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The following dataframe reports all relevant numeric values presented in the boxplots. The data is grouped by <code>Position</code>, then <code>Transferred</code> to illustrate the differences between the average number of regular season and postseason games started.</p>
+<div id="b6c099fc" class="cell" data-execution_count="34">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>rq_1_2_df <span class="op">=</span> combined_game.merge(</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>    combined_career[[<span class="st">'Player Id'</span>, <span class="st">'Transferred'</span>]],</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>    on<span class="op">=</span><span class="st">'Player Id'</span>,</span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>    how<span class="op">=</span><span class="st">'left'</span></span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="f9c46e44" class="cell" data-execution_count="35">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>rq_1_2_df <span class="op">=</span> rq_1_2_df[[<span class="st">'Transferred'</span>, <span class="st">'Position'</span>, <span class="st">'Num Games Started'</span>, <span class="st">'Num Postseason'</span>]].dropna()</span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a><span class="co"># compute means per Position for each Transferred value (Series indexed by Position)</span></span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a>start_T <span class="op">=</span> rq_1_2_df[rq_1_2_df[<span class="st">'Transferred'</span>] <span class="op">==</span> <span class="va">True</span>].groupby(<span class="st">'Position'</span>)[<span class="st">'Num Games Started'</span>].mean()</span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a>start_F <span class="op">=</span> rq_1_2_df[rq_1_2_df[<span class="st">'Transferred'</span>] <span class="op">==</span> <span class="va">False</span>].groupby(<span class="st">'Position'</span>)[<span class="st">'Num Games Started'</span>].mean()</span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a>post_T <span class="op">=</span> rq_1_2_df[rq_1_2_df[<span class="st">'Transferred'</span>] <span class="op">==</span> <span class="va">True</span>].groupby(<span class="st">'Position'</span>)[<span class="st">'Num Postseason'</span>].mean()</span>
+<span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a>post_F <span class="op">=</span> rq_1_2_df[rq_1_2_df[<span class="st">'Transferred'</span>] <span class="op">==</span> <span class="va">False</span>].groupby(<span class="st">'Position'</span>)[<span class="st">'Num Postseason'</span>].mean()</span>
+<span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a><span class="co"># subtract (aligns by Position); optionally fill missing with 0 or keep NaN to indicate missing group</span></span>
+<span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a>started_diff_by_pos <span class="op">=</span> start_T.subtract(start_F)            <span class="co"># keep NaN if either missing</span></span>
+<span id="cb41-12"><a href="#cb41-12" aria-hidden="true" tabindex="-1"></a>postseason_diff_by_pos <span class="op">=</span> post_T.subtract(post_F)</span>
+<span id="cb41-13"><a href="#cb41-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-14"><a href="#cb41-14" aria-hidden="true" tabindex="-1"></a><span class="co"># map the per-position diff back to each row</span></span>
+<span id="cb41-15"><a href="#cb41-15" aria-hidden="true" tabindex="-1"></a>rq_1_2_df[<span class="st">'Started diff'</span>] <span class="op">=</span> rq_1_2_df[<span class="st">'Position'</span>].<span class="bu">map</span>(started_diff_by_pos)</span>
+<span id="cb41-16"><a href="#cb41-16" aria-hidden="true" tabindex="-1"></a>rq_1_2_df[<span class="st">'Postseason diff'</span>] <span class="op">=</span> rq_1_2_df[<span class="st">'Position'</span>].<span class="bu">map</span>(postseason_diff_by_pos)</span>
+<span id="cb41-17"><a href="#cb41-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-18"><a href="#cb41-18" aria-hidden="true" tabindex="-1"></a>rq_1_2_df.groupby([<span class="st">'Position'</span>, <span class="st">'Transferred'</span>])[[<span class="st">'Num Games Started'</span>, <span class="st">'Num Postseason'</span>, <span class="st">'Started diff'</span>, <span class="st">'Postseason diff'</span>]].mean()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="35">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Num Games Started</th>
+<th data-quarto-table-cell-role="th">Num Postseason</th>
+<th data-quarto-table-cell-role="th">Started diff</th>
+<th data-quarto-table-cell-role="th">Postseason diff</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Position</th>
+<th data-quarto-table-cell-role="th">Transferred</th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">C</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>94.255521</td>
+<td>3.633147</td>
+<td>-8.513023</td>
+<td>-0.088008</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>85.742498</td>
+<td>3.545139</td>
+<td>-8.513023</td>
+<td>-0.088008</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">CB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>66.222023</td>
+<td>4.637555</td>
+<td>65.533297</td>
+<td>2.182096</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>131.755319</td>
+<td>6.819651</td>
+<td>65.533297</td>
+<td>2.182096</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">DB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>42.316475</td>
+<td>3.080058</td>
+<td>24.009972</td>
+<td>0.699348</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>66.326447</td>
+<td>3.779406</td>
+<td>24.009972</td>
+<td>0.699348</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">DE</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>75.054454</td>
+<td>3.128672</td>
+<td>17.669419</td>
+<td>3.742374</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>92.723873</td>
+<td>6.871047</td>
+<td>17.669419</td>
+<td>3.742374</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">DT</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>112.962041</td>
+<td>5.290215</td>
+<td>-33.614728</td>
+<td>0.169386</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>79.347313</td>
+<td>5.459601</td>
+<td>-33.614728</td>
+<td>0.169386</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">FB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>21.718452</td>
+<td>3.403175</td>
+<td>34.885966</td>
+<td>4.584252</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>56.604419</td>
+<td>7.987427</td>
+<td>34.885966</td>
+<td>4.584252</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">FS</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>94.842269</td>
+<td>6.413094</td>
+<td>12.72518</td>
+<td>-1.650974</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>107.567449</td>
+<td>4.762121</td>
+<td>12.72518</td>
+<td>-1.650974</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">G</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>92.299074</td>
+<td>5.789770</td>
+<td>7.32131</td>
+<td>-0.829550</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>99.620383</td>
+<td>4.960219</td>
+<td>7.32131</td>
+<td>-0.829550</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">ILB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>89.133251</td>
+<td>3.908963</td>
+<td>2.330012</td>
+<td>0.204034</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>91.463264</td>
+<td>4.112997</td>
+<td>2.330012</td>
+<td>0.204034</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">K</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>0.0</td>
+<td>10.657198</td>
+<td>0.0</td>
+<td>3.334628</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>0.0</td>
+<td>13.991826</td>
+<td>0.0</td>
+<td>3.334628</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">LB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>53.416735</td>
+<td>4.805053</td>
+<td>26.202959</td>
+<td>-1.561555</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>79.619694</td>
+<td>3.243499</td>
+<td>26.202959</td>
+<td>-1.561555</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">LS</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>0.108643</td>
+<td>6.326134</td>
+<td>-0.108643</td>
+<td>-2.067115</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>0.0</td>
+<td>4.259019</td>
+<td>-0.108643</td>
+<td>-2.067115</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">MLB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>112.459877</td>
+<td>5.595706</td>
+<td>4.049563</td>
+<td>-4.547648</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>116.50944</td>
+<td>1.048057</td>
+<td>4.049563</td>
+<td>-4.547648</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">NT</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>70.516076</td>
+<td>3.516892</td>
+<td>56.782386</td>
+<td>6.604243</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>127.298462</td>
+<td>10.121135</td>
+<td>56.782386</td>
+<td>6.604243</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">OG</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>50.128325</td>
+<td>4.444859</td>
+<td>41.366091</td>
+<td>1.039942</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>91.494416</td>
+<td>5.484801</td>
+<td>41.366091</td>
+<td>1.039942</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">OL</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>2.0</td>
+<td>0.000000</td>
+<td>NaN</td>
+<td>NaN</td>
+</tr>
+<tr class="even">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">OLB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>111.082968</td>
+<td>7.253286</td>
+<td>-5.812008</td>
+<td>2.759515</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">True</th>
+<td>105.27096</td>
+<td>10.012801</td>
+<td>-5.812008</td>
+<td>2.759515</td>
+</tr>
+<tr class="even">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">OT</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>42.825581</td>
+<td>3.874078</td>
+<td>33.123448</td>
+<td>-0.173662</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">True</th>
+<td>75.949029</td>
+<td>3.700416</td>
+<td>33.123448</td>
+<td>-0.173662</td>
+</tr>
+<tr class="even">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">P</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>0.0</td>
+<td>7.723630</td>
+<td>0.0</td>
+<td>0.032079</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">True</th>
+<td>0.0</td>
+<td>7.755709</td>
+<td>0.0</td>
+<td>0.032079</td>
+</tr>
+<tr class="even">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">QB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>191.741993</td>
+<td>15.807542</td>
+<td>-95.796448</td>
+<td>-10.677834</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">True</th>
+<td>95.945545</td>
+<td>5.129708</td>
+<td>-95.796448</td>
+<td>-10.677834</td>
+</tr>
+<tr class="even">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">RB</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>43.018633</td>
+<td>3.632651</td>
+<td>28.461716</td>
+<td>1.550626</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">True</th>
+<td>71.480349</td>
+<td>5.183277</td>
+<td>28.461716</td>
+<td>1.550626</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">SAF</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>0.63964</td>
+<td>0.000000</td>
+<td>NaN</td>
+<td>NaN</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">SS</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>61.628824</td>
+<td>4.785832</td>
+<td>60.465613</td>
+<td>3.571534</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>122.094437</td>
+<td>8.357365</td>
+<td>60.465613</td>
+<td>3.571534</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">T</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>117.77903</td>
+<td>5.012223</td>
+<td>-1.522883</td>
+<td>-0.989101</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>116.256147</td>
+<td>4.023122</td>
+<td>-1.522883</td>
+<td>-0.989101</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">TE</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>117.616683</td>
+<td>5.273450</td>
+<td>-19.850175</td>
+<td>0.370519</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>97.766508</td>
+<td>5.643968</td>
+<td>-19.850175</td>
+<td>0.370519</td>
+</tr>
+<tr class="odd">
+<th rowspan="2" data-quarto-table-cell-role="th" data-valign="top">WR</th>
+<th data-quarto-table-cell-role="th">False</th>
+<td>75.079236</td>
+<td>6.549709</td>
+<td>38.950337</td>
+<td>0.262767</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">True</th>
+<td>114.029573</td>
+<td>6.812476</td>
+<td>38.950337</td>
+<td>0.262767</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="7648163b" class="cell" data-execution_count="36">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>summary_df <span class="op">=</span> rq_1_2_df.groupby([<span class="st">'Position'</span>, <span class="st">'Transferred'</span>])[[<span class="st">'Num Games Started'</span>, <span class="st">'Num Postseason'</span>]].mean().unstack()</span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">14</span>, <span class="dv">6</span>))</span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-5"><a href="#cb42-5" aria-hidden="true" tabindex="-1"></a>summary_df[<span class="st">'Num Games Started'</span>].plot(kind<span class="op">=</span><span class="st">'bar'</span>, ax<span class="op">=</span>axes[<span class="dv">0</span>], color<span class="op">=</span>[<span class="st">'lightcoral'</span>, <span class="st">'lightgreen'</span>])</span>
+<span id="cb42-6"><a href="#cb42-6" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].set_title(<span class="st">'Regular Season Games Started by Position'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb42-7"><a href="#cb42-7" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].set_xlabel(<span class="st">'Position'</span>)</span>
+<span id="cb42-8"><a href="#cb42-8" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].set_ylabel(<span class="st">'Average Games Started'</span>)</span>
+<span id="cb42-9"><a href="#cb42-9" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].legend([<span class="st">'Not Transferred'</span>, <span class="st">'Transferred'</span>])</span>
+<span id="cb42-10"><a href="#cb42-10" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].tick_params(axis<span class="op">=</span><span class="st">'x'</span>, rotation<span class="op">=</span><span class="dv">45</span>)</span>
+<span id="cb42-11"><a href="#cb42-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-12"><a href="#cb42-12" aria-hidden="true" tabindex="-1"></a>summary_df[<span class="st">'Num Postseason'</span>].plot(kind<span class="op">=</span><span class="st">'bar'</span>, ax<span class="op">=</span>axes[<span class="dv">1</span>], color<span class="op">=</span>[<span class="st">'lightcoral'</span>, <span class="st">'lightgreen'</span>])</span>
+<span id="cb42-13"><a href="#cb42-13" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].set_title(<span class="st">'Postseason Games by Position'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb42-14"><a href="#cb42-14" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].set_xlabel(<span class="st">'Position'</span>)</span>
+<span id="cb42-15"><a href="#cb42-15" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].set_ylabel(<span class="st">'Average Postseason Games'</span>)</span>
+<span id="cb42-16"><a href="#cb42-16" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].legend([<span class="st">'Not Transferred'</span>, <span class="st">'Transferred'</span>])</span>
+<span id="cb42-17"><a href="#cb42-17" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].tick_params(axis<span class="op">=</span><span class="st">'x'</span>, rotation<span class="op">=</span><span class="dv">45</span>)</span>
+<span id="cb42-18"><a href="#cb42-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-19"><a href="#cb42-19" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb42-20"><a href="#cb42-20" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-37-output-1.png" width="1326" height="559" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section id="supervised-ml" class="level2">
+<h2 class="anchored" data-anchor-id="supervised-ml">Supervised ML</h2>
+<p>The supervised task we decided to use is the random forest classifier. The primary motivation for this decision comes from the fact that the datasets we analyze contain ordinal, nominal, and numeric values. These columns all contain information which could be pertinent to determining whether a player was involved in a transaction, and could not be manually eliminated. This approach will answer RQ4, because a random forest classifier can assign a numeric value of importance to each feature of the dataset, allowing us to easily interpret which features have the greatest impact on the number of teams a player plays for throughout their career.</p>
+<p>We decided to use a random forest classifier for the supervised machine learning component of this course due to the ordinal, nominal, and numeric attributes each relevant spreadsheet in the dataset contains. The relevant spreadsheet used to answer RQ4 are all of the Game_Logs files. Each spreadsheet underwent the cleaning and modernizing described in the data description section. One additional modification the data underwent was the addition of the Transferred column previously observed in the data analysis section. That column is true when the player has played for more than one team, and false otherwise. One potential issue with this column is that it does not make the distinction between transactions initiated by the organization or by the player. Players have contracts with teams which will expire, allowing them to negotiate with other teams and go to different teams if they so desire.</p>
+<div id="a695c50c" class="cell" data-execution_count="37">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>game_RB <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Runningback.csv'</span>))</span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a>game_P <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Punters.csv'</span>))</span>
+<span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a>game_K <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Kickers.csv'</span>))</span>
+<span id="cb43-4"><a href="#cb43-4" aria-hidden="true" tabindex="-1"></a>game_OL <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Offensive_Line.csv'</span>))</span>
+<span id="cb43-5"><a href="#cb43-5" aria-hidden="true" tabindex="-1"></a>game_WRTE <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Quarterback.csv'</span>))</span>
+<span id="cb43-6"><a href="#cb43-6" aria-hidden="true" tabindex="-1"></a>game_QB <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Wide_Receiver_and_Tight_End.csv'</span>))</span>
+<span id="cb43-7"><a href="#cb43-7" aria-hidden="true" tabindex="-1"></a>game_DL <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Game_Logs_Quarterback.csv'</span>))</span>
+<span id="cb43-8"><a href="#cb43-8" aria-hidden="true" tabindex="-1"></a>game_df_list <span class="op">=</span> [game_RB, game_P, game_K, game_WRTE, game_QB, game_DL]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>This function cleans a specific column by converting it to a numeric value.</p>
+<div id="19b02ff5" class="cell" data-execution_count="38">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> clean_longest_int_return(x):</span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">type</span>(x) <span class="kw">in</span> [<span class="bu">int</span>, <span class="bu">float</span>, <span class="bu">bool</span>]: <span class="cf">return</span> x</span>
+<span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="st">'T'</span> <span class="kw">in</span> x:</span>
+<span id="cb44-5"><a href="#cb44-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> np.float32(x[:<span class="op">-</span><span class="dv">1</span>])</span>
+<span id="cb44-6"><a href="#cb44-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb44-7"><a href="#cb44-7" aria-hidden="true" tabindex="-1"></a>        x <span class="op">=</span> x.replace(<span class="st">','</span>, <span class="st">''</span>)</span>
+<span id="cb44-8"><a href="#cb44-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> np.float32(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>Apply all preprocessing and cleaning to list of Game Logs DataFrames.</p>
+<div id="892bb293" class="cell" data-execution_count="39">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, df <span class="kw">in</span> <span class="bu">enumerate</span>(game_df_list):</span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.merge(</span>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>        combined_career[[<span class="st">'Player Id'</span>, <span class="st">'Transferred'</span>]],</span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>        on<span class="op">=</span><span class="st">'Player Id'</span>,</span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>        how<span class="op">=</span><span class="st">'left'</span></span>
+<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb45-7"><a href="#cb45-7" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.drop(columns<span class="op">=</span>[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>, <span class="st">'Name'</span>, <span class="st">'Year'</span>, <span class="st">'Week'</span>,<span class="st">'Season'</span>, <span class="st">'Outcome'</span>, <span class="st">'Game Date'</span>, <span class="st">'Home or Away'</span>, <span class="st">'Opponent'</span>, <span class="st">'Score'</span>, <span class="st">'Games Played'</span>, <span class="st">'Games Started'</span>])</span>
+<span id="cb45-8"><a href="#cb45-8" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.replace(<span class="st">'--'</span>, <span class="dv">0</span>).dropna()</span>
+<span id="cb45-9"><a href="#cb45-9" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.<span class="bu">map</span>(clean_longest_int_return)</span>
+<span id="cb45-10"><a href="#cb45-10" aria-hidden="true" tabindex="-1"></a>    game_df_list[idx] <span class="op">=</span> df</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="research-question-4-what-are-the-most-important-game-performance-statistics-which-influence-whether-a-player-is-traded-or-not" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-4-what-are-the-most-important-game-performance-statistics-which-influence-whether-a-player-is-traded-or-not">Research Question 4: What are the most important game performance statistics which influence whether a player is traded or not?</h3>
+<p>While there are many off-field factors which influence the details of a transaction involving a player, a significant contributor to trade considerations is a player’s on-field performance. Each position on a NFL roster has specific requirements and constraints, meaning there is no “single formula” which could be applied to all players an organization is considering adding to their roster. The NFL combine illustrates this perfectly, as certain players participate in position-specific events which assess their performance for their chosen position. This paper will use supervised learning to determine which specific attributes of a player’s on-field performance have the largest impact on their participation in a transaction, with respect to the position they play.</p>
+<p>The following code block creates a graph depicting the most relevant attributes with respect to whether or not a player has played for more than one team. Each plot is specific to one/few positions on the field.</p>
+<p><code>cms</code> is a variable which stores the <code>confusion_matrix</code> for every single model that was just created.</p>
+<p><code>crs</code> is a variable which stores the <code>classification_report</code> for every single model that was just created.</p>
+<div id="73260728" class="cell" data-execution_count="40">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>feature_rankings <span class="op">=</span> []</span>
+<span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a>cms <span class="op">=</span> []</span>
+<span id="cb46-3"><a href="#cb46-3" aria-hidden="true" tabindex="-1"></a>crs <span class="op">=</span> []</span>
+<span id="cb46-4"><a href="#cb46-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-5"><a href="#cb46-5" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> ListedColormap</span>
+<span id="cb46-6"><a href="#cb46-6" aria-hidden="true" tabindex="-1"></a>cmap <span class="op">=</span> ListedColormap([<span class="st">'blue'</span>, <span class="st">'orange'</span>])</span>
+<span id="cb46-7"><a href="#cb46-7" aria-hidden="true" tabindex="-1"></a>evrs <span class="op">=</span> []</span>
+<span id="cb46-8"><a href="#cb46-8" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(game_df_list)</span>
+<span id="cb46-9"><a href="#cb46-9" aria-hidden="true" tabindex="-1"></a>cols <span class="op">=</span> <span class="dv">3</span> <span class="co"># how many plots per row</span></span>
+<span id="cb46-10"><a href="#cb46-10" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> (n <span class="op">+</span> cols <span class="op">-</span> <span class="dv">1</span>) <span class="op">//</span> cols  <span class="co"># ceiling division</span></span>
+<span id="cb46-11"><a href="#cb46-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-12"><a href="#cb46-12" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(rows, cols, figsize<span class="op">=</span>(<span class="dv">24</span>, <span class="dv">4</span><span class="op">*</span>rows))</span>
+<span id="cb46-13"><a href="#cb46-13" aria-hidden="true" tabindex="-1"></a>axes <span class="op">=</span> axes.flatten()</span>
+<span id="cb46-14"><a href="#cb46-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-15"><a href="#cb46-15" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, df <span class="kw">in</span> <span class="bu">enumerate</span>(game_df_list):</span>
+<span id="cb46-16"><a href="#cb46-16" aria-hidden="true" tabindex="-1"></a>    data <span class="op">=</span> df.drop(columns<span class="op">=</span>[<span class="st">'Transferred'</span>])</span>
+<span id="cb46-17"><a href="#cb46-17" aria-hidden="true" tabindex="-1"></a>    target <span class="op">=</span> df[<span class="st">'Transferred'</span>]</span>
+<span id="cb46-18"><a href="#cb46-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-19"><a href="#cb46-19" aria-hidden="true" tabindex="-1"></a>    X_train, X_test, y_train, y_test <span class="op">=</span> train_test_split(data, target, test_size<span class="op">=</span><span class="fl">0.2</span>, random_state<span class="op">=</span><span class="dv">1234</span>)</span>
+<span id="cb46-20"><a href="#cb46-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-21"><a href="#cb46-21" aria-hidden="true" tabindex="-1"></a>    model <span class="op">=</span> DecisionTreeClassifier(</span>
+<span id="cb46-22"><a href="#cb46-22" aria-hidden="true" tabindex="-1"></a>        criterion<span class="op">=</span><span class="st">'gini'</span>,</span>
+<span id="cb46-23"><a href="#cb46-23" aria-hidden="true" tabindex="-1"></a>        max_depth<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb46-24"><a href="#cb46-24" aria-hidden="true" tabindex="-1"></a>        min_samples_split<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb46-25"><a href="#cb46-25" aria-hidden="true" tabindex="-1"></a>        random_state<span class="op">=</span><span class="dv">1234</span></span>
+<span id="cb46-26"><a href="#cb46-26" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb46-27"><a href="#cb46-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-28"><a href="#cb46-28" aria-hidden="true" tabindex="-1"></a>    model.fit(X_train, y_train)</span>
+<span id="cb46-29"><a href="#cb46-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-30"><a href="#cb46-30" aria-hidden="true" tabindex="-1"></a>    y_pred <span class="op">=</span> model.predict(X_test)</span>
+<span id="cb46-31"><a href="#cb46-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-32"><a href="#cb46-32" aria-hidden="true" tabindex="-1"></a>    importances <span class="op">=</span> <span class="bu">zip</span>(data.columns, model.feature_importances_) <span class="co"># associate each importance with respective feature name</span></span>
+<span id="cb46-33"><a href="#cb46-33" aria-hidden="true" tabindex="-1"></a>    most_important <span class="op">=</span> <span class="bu">sorted</span>(importances, key<span class="op">=</span><span class="kw">lambda</span> x: x[<span class="dv">1</span>], reverse<span class="op">=</span><span class="va">True</span>) <span class="co"># sort zip object by 2nd element</span></span>
+<span id="cb46-34"><a href="#cb46-34" aria-hidden="true" tabindex="-1"></a>    important_features, important_values <span class="op">=</span> <span class="bu">zip</span>(<span class="op">*</span>most_important) <span class="co"># unpack zip object into two sorted lists for matplotlib</span></span>
+<span id="cb46-35"><a href="#cb46-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-36"><a href="#cb46-36" aria-hidden="true" tabindex="-1"></a>    plot <span class="op">=</span> axes[idx]</span>
+<span id="cb46-37"><a href="#cb46-37" aria-hidden="true" tabindex="-1"></a>    plot.barh(important_features, important_values, color<span class="op">=</span><span class="st">'skyblue'</span>)</span>
+<span id="cb46-38"><a href="#cb46-38" aria-hidden="true" tabindex="-1"></a>    plot.set_xlabel(<span class="st">'Gini Importance'</span>)</span>
+<span id="cb46-39"><a href="#cb46-39" aria-hidden="true" tabindex="-1"></a>    plot.set_title(<span class="ss">f'Feature Importance - </span><span class="sc">{</span>game_stats[idx][:<span class="op">-</span><span class="dv">4</span>]<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb46-40"><a href="#cb46-40" aria-hidden="true" tabindex="-1"></a>    plot.invert_yaxis()</span>
+<span id="cb46-41"><a href="#cb46-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb46-42"><a href="#cb46-42" aria-hidden="true" tabindex="-1"></a>    cm <span class="op">=</span> confusion_matrix(y_test, y_pred)</span>
+<span id="cb46-43"><a href="#cb46-43" aria-hidden="true" tabindex="-1"></a>    cms.append(cm)</span>
+<span id="cb46-44"><a href="#cb46-44" aria-hidden="true" tabindex="-1"></a>    cr <span class="op">=</span> classification_report(y_test, y_pred)</span>
+<span id="cb46-45"><a href="#cb46-45" aria-hidden="true" tabindex="-1"></a>    crs.append(cr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-41-output-1.png" width="1992" height="677" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="6b49af85" class="cell" data-execution_count="41">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cms)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>[array([[ 62047,  52547],
+       [  2445, 317096]]), array([[ 17616,   3386],
+       [   299, 125290]]), array([[ 18115,   8173],
+       [   865, 124821]]), array([[ 44763,  18851],
+       [   128, 249611]]), array([[ 48926, 119754],
+       [  6638, 538316]]), array([[ 44763,  18851],
+       [   128, 249611]])]</code></pre>
+</div>
+</div>
+<div id="81fa6985" class="cell" data-execution_count="42">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">' '</span>.join(crs))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>              precision    recall  f1-score   support
+
+       False       0.96      0.54      0.69    114594
+        True       0.86      0.99      0.92    319541
+
+    accuracy                           0.87    434135
+   macro avg       0.91      0.77      0.81    434135
+weighted avg       0.89      0.87      0.86    434135
+               precision    recall  f1-score   support
+
+       False       0.98      0.84      0.91     21002
+        True       0.97      1.00      0.99    125589
+
+    accuracy                           0.97    146591
+   macro avg       0.98      0.92      0.95    146591
+weighted avg       0.98      0.97      0.97    146591
+               precision    recall  f1-score   support
+
+       False       0.95      0.69      0.80     26288
+        True       0.94      0.99      0.97    125686
+
+    accuracy                           0.94    151974
+   macro avg       0.95      0.84      0.88    151974
+weighted avg       0.94      0.94      0.94    151974
+               precision    recall  f1-score   support
+
+       False       1.00      0.70      0.83     63614
+        True       0.93      1.00      0.96    249739
+
+    accuracy                           0.94    313353
+   macro avg       0.96      0.85      0.89    313353
+weighted avg       0.94      0.94      0.94    313353
+               precision    recall  f1-score   support
+
+       False       0.88      0.29      0.44    168680
+        True       0.82      0.99      0.89    544954
+
+    accuracy                           0.82    713634
+   macro avg       0.85      0.64      0.67    713634
+weighted avg       0.83      0.82      0.79    713634
+               precision    recall  f1-score   support
+
+       False       1.00      0.70      0.83     63614
+        True       0.93      1.00      0.96    249739
+
+    accuracy                           0.94    313353
+   macro avg       0.96      0.85      0.89    313353
+weighted avg       0.94      0.94      0.94    313353
+</code></pre>
+</div>
+</div>
+<div id="14c961d1" class="cell" data-execution_count="43">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">18</span>, <span class="dv">10</span>))</span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>axes <span class="op">=</span> axes.flatten()</span>
+<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, cm <span class="kw">in</span> <span class="bu">enumerate</span>(cms):</span>
+<span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a>    sns.heatmap(cm, annot<span class="op">=</span><span class="va">True</span>, fmt<span class="op">=</span><span class="st">'d'</span>, cmap<span class="op">=</span><span class="st">'Blues'</span>, ax<span class="op">=</span>axes[idx], </span>
+<span id="cb51-6"><a href="#cb51-6" aria-hidden="true" tabindex="-1"></a>                cbar_kws<span class="op">=</span>{<span class="st">'label'</span>: <span class="st">'Count'</span>})</span>
+<span id="cb51-7"><a href="#cb51-7" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_title(<span class="ss">f'Confusion Matrix - </span><span class="sc">{</span>game_stats[idx][:<span class="op">-</span><span class="dv">4</span>]<span class="sc">}</span><span class="ss">'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb51-8"><a href="#cb51-8" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_xlabel(<span class="st">'Predicted'</span>)</span>
+<span id="cb51-9"><a href="#cb51-9" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_ylabel(<span class="st">'Actual'</span>)</span>
+<span id="cb51-10"><a href="#cb51-10" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_xticklabels([<span class="st">'Not Transferred'</span>, <span class="st">'Transferred'</span>])</span>
+<span id="cb51-11"><a href="#cb51-11" aria-hidden="true" tabindex="-1"></a>    axes[idx].set_yticklabels([<span class="st">'Not Transferred'</span>, <span class="st">'Transferred'</span>])</span>
+<span id="cb51-12"><a href="#cb51-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb51-13"><a href="#cb51-13" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb51-14"><a href="#cb51-14" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-44-output-1.png" width="1704" height="944" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="unsupervised-ml" class="level2">
+<h2 class="anchored" data-anchor-id="unsupervised-ml">Unsupervised ML</h2>
+<p>The unsupervised machine learning approach we decided to use in this paper is k-means clustering. K-means was chosen in this paper because it is suitable for creating unlabeled groups from a large dataset. In the NFL, players can be traded for a variety of reasons. We believe it is worthwhile to investigate which specific factors of a player’s on-field performance may have an impact on the number of teams they have played for. Specifically, we would like to investigate RQ5 and use the groupings to try to determine what makes players who have been traded similar.</p>
+<p>For the unsupervised learning portion of this project I used k-means grouping to investigate if there were any similarities between those who played on more than one team and those who have not. The spreadsheet group used for this portion of the project is the Career_Stats group, as RQ5 is focused on uncovering hidden relationships between the players’ aggregate season statistics, as opposed to their game-by-game performance. The sheets in the Career_Stats group are: Defensive, Field_Goal_Kickers, Fumbles, Kick_Return, Kickoff, Offensive_Line, Passing, Punt_Return, Punting, Receiving, and Rushing.</p>
+<p>Principal Components Analysis (PCA) was used to reduce the number of dimensions of the dataset to two. The motivation behind reducing to two components is for the ease of visualization of the PCA and k-means grouping. The following console output is the explained variance ratios for components 1 and 2, for each sheet in the Career_Stats group.</p>
+<p>The clustering algorithm we used to analyze the data after the PCA is k-means clustering. We set the number of target clusters to be 2, as the research question is trying to identify similarities between the group of players that have been traded, or the group of players that have not been traded. Figure 9 shows all instances of k-means clustering for each sheet after its own PCA. The sheet Career_Stats_Offensive_Line.csv is omitted due to the lack of attributes of that sheet.</p>
+<div id="989e6cdc" class="cell" data-execution_count="44">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb52"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>career_defensive <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Defensive.csv'</span>))</span>
+<span id="cb52-2"><a href="#cb52-2" aria-hidden="true" tabindex="-1"></a>career_field_goal_kickers <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Field_Goal_Kickers.csv'</span>))</span>
+<span id="cb52-3"><a href="#cb52-3" aria-hidden="true" tabindex="-1"></a>career_fumbles <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Fumbles.csv'</span>))</span>
+<span id="cb52-4"><a href="#cb52-4" aria-hidden="true" tabindex="-1"></a>career_kick_return <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Kick_Return.csv'</span>))</span>
+<span id="cb52-5"><a href="#cb52-5" aria-hidden="true" tabindex="-1"></a>career_kickoff <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Kickoff.csv'</span>))</span>
+<span id="cb52-6"><a href="#cb52-6" aria-hidden="true" tabindex="-1"></a><span class="co"># career_offensive_line = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Offensive_Line.csv'))</span></span>
+<span id="cb52-7"><a href="#cb52-7" aria-hidden="true" tabindex="-1"></a>career_passing <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Passing.csv'</span>))</span>
+<span id="cb52-8"><a href="#cb52-8" aria-hidden="true" tabindex="-1"></a>career_punt_return <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Punt_Return.csv'</span>))</span>
+<span id="cb52-9"><a href="#cb52-9" aria-hidden="true" tabindex="-1"></a>career_punting <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Punting.csv'</span>))</span>
+<span id="cb52-10"><a href="#cb52-10" aria-hidden="true" tabindex="-1"></a>career_receiving <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Receiving.csv'</span>))</span>
+<span id="cb52-11"><a href="#cb52-11" aria-hidden="true" tabindex="-1"></a>career_rushing <span class="op">=</span> pd.read_csv(os.path.join(DATA_PATH, <span class="st">'Career_Stats_Rushing.csv'</span>))</span>
+<span id="cb52-12"><a href="#cb52-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb52-13"><a href="#cb52-13" aria-hidden="true" tabindex="-1"></a>career_df_list <span class="op">=</span> [career_defensive,career_field_goal_kickers,career_fumbles,career_kick_return,career_kickoff,career_passing,career_punt_return,career_punting,career_receiving,career_rushing]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>This block performs the necessary preprocessing and cleaning (similar to the <code>Game_Statistics</code> group) to prepare the data to answer the following research question.</p>
+<div id="57d6ec0e" class="cell" data-execution_count="45">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, df <span class="kw">in</span> <span class="bu">enumerate</span>(career_df_list):</span>
+<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.merge(</span>
+<span id="cb53-3"><a href="#cb53-3" aria-hidden="true" tabindex="-1"></a>        combined_career[[<span class="st">'Player Id'</span>, <span class="st">'Transferred'</span>]],</span>
+<span id="cb53-4"><a href="#cb53-4" aria-hidden="true" tabindex="-1"></a>        on<span class="op">=</span><span class="st">'Player Id'</span>,</span>
+<span id="cb53-5"><a href="#cb53-5" aria-hidden="true" tabindex="-1"></a>        how<span class="op">=</span><span class="st">'left'</span></span>
+<span id="cb53-6"><a href="#cb53-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb53-7"><a href="#cb53-7" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.drop(columns<span class="op">=</span>[<span class="st">'Player Id'</span>, <span class="st">'Position'</span>, <span class="st">'Name'</span>, <span class="st">'Year'</span>, <span class="st">'Games Played'</span>, <span class="st">'Team'</span>])</span>
+<span id="cb53-8"><a href="#cb53-8" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.replace(<span class="st">'--'</span>, <span class="dv">0</span>).dropna()</span>
+<span id="cb53-9"><a href="#cb53-9" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> df.<span class="bu">map</span>(clean_longest_int_return)</span>
+<span id="cb53-10"><a href="#cb53-10" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb53-11"><a href="#cb53-11" aria-hidden="true" tabindex="-1"></a>    career_df_list[idx] <span class="op">=</span> df</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="research-question-5-what-are-some-attributes-if-any-which-all-traded-players-have-in-common" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-5-what-are-some-attributes-if-any-which-all-traded-players-have-in-common">Research Question 5: What are some attributes, if any, which all traded players have in common?</h3>
+<p>It is worthwhile to investigate the possibility of players who have played for more than one team in their career all sharing some defining trait or characteristic which would increase their likelihood of being involved in a transaction. There are many factors that all parties involved must be aware of when constructing a trade involving a player. Potential factors include player performance, on- and off-field behavior, composition of departing and receiving team rosters, team management personnel, and team salary constraints. This paper will determine the magnitude of the impact of a player’s on-field performance with respect to their involvement in one or more transactions between teams.</p>
+<p><code>Career_Stats_Offensive_Line.csv</code> is omitted because it does not have enough features to perform a principal components analysis.</p>
+<div id="0911119c" class="cell" data-execution_count="46">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> ListedColormap</span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a>cmap <span class="op">=</span> ListedColormap([<span class="st">'blue'</span>, <span class="st">'orange'</span>])</span>
+<span id="cb54-3"><a href="#cb54-3" aria-hidden="true" tabindex="-1"></a>evrs <span class="op">=</span> []</span>
+<span id="cb54-4"><a href="#cb54-4" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(career_df_list)</span>
+<span id="cb54-5"><a href="#cb54-5" aria-hidden="true" tabindex="-1"></a>cols <span class="op">=</span> <span class="dv">3</span> <span class="co"># how many plots per row</span></span>
+<span id="cb54-6"><a href="#cb54-6" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> (n <span class="op">+</span> cols <span class="op">-</span> <span class="dv">1</span>) <span class="op">//</span> cols  <span class="co"># ceiling division</span></span>
+<span id="cb54-7"><a href="#cb54-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-8"><a href="#cb54-8" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(rows, cols, figsize<span class="op">=</span>(<span class="dv">24</span>, <span class="dv">4</span><span class="op">*</span>rows))</span>
+<span id="cb54-9"><a href="#cb54-9" aria-hidden="true" tabindex="-1"></a>axes <span class="op">=</span> axes.flatten()</span>
+<span id="cb54-10"><a href="#cb54-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-11"><a href="#cb54-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> idx, df <span class="kw">in</span> <span class="bu">enumerate</span>(career_df_list):</span>
+<span id="cb54-12"><a href="#cb54-12" aria-hidden="true" tabindex="-1"></a>    data <span class="op">=</span> df.drop(columns<span class="op">=</span>[<span class="st">'Transferred'</span>])</span>
+<span id="cb54-13"><a href="#cb54-13" aria-hidden="true" tabindex="-1"></a>    target <span class="op">=</span> df[<span class="st">'Transferred'</span>]</span>
+<span id="cb54-14"><a href="#cb54-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-15"><a href="#cb54-15" aria-hidden="true" tabindex="-1"></a>    scaler <span class="op">=</span> StandardScaler()</span>
+<span id="cb54-16"><a href="#cb54-16" aria-hidden="true" tabindex="-1"></a>    data_scaled <span class="op">=</span> scaler.fit_transform(data)</span>
+<span id="cb54-17"><a href="#cb54-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-18"><a href="#cb54-18" aria-hidden="true" tabindex="-1"></a>    model <span class="op">=</span> PCA(n_components<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb54-19"><a href="#cb54-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-20"><a href="#cb54-20" aria-hidden="true" tabindex="-1"></a>    X_pca <span class="op">=</span> model.fit_transform(data_scaled)</span>
+<span id="cb54-21"><a href="#cb54-21" aria-hidden="true" tabindex="-1"></a>    evr <span class="op">=</span> model.explained_variance_ratio_</span>
+<span id="cb54-22"><a href="#cb54-22" aria-hidden="true" tabindex="-1"></a>    evrs.append(evr)</span>
+<span id="cb54-23"><a href="#cb54-23" aria-hidden="true" tabindex="-1"></a>    df_pca <span class="op">=</span> pd.DataFrame(X_pca, columns<span class="op">=</span>[<span class="st">'PC1'</span>, <span class="st">'PC2'</span>])</span>
+<span id="cb54-24"><a href="#cb54-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-25"><a href="#cb54-25" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> <span class="dv">2</span>  <span class="co"># try different k</span></span>
+<span id="cb54-26"><a href="#cb54-26" aria-hidden="true" tabindex="-1"></a>    kmeans <span class="op">=</span> KMeans(n_clusters<span class="op">=</span>k, random_state<span class="op">=</span><span class="dv">1234</span>)</span>
+<span id="cb54-27"><a href="#cb54-27" aria-hidden="true" tabindex="-1"></a>    df_pca[<span class="st">'cluster'</span>] <span class="op">=</span> kmeans.fit_predict(df_pca[[<span class="st">'PC1'</span>,<span class="st">'PC2'</span>]])</span>
+<span id="cb54-28"><a href="#cb54-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb54-29"><a href="#cb54-29" aria-hidden="true" tabindex="-1"></a>    <span class="co"># plt.figure(figsize=(8,6))</span></span>
+<span id="cb54-30"><a href="#cb54-30" aria-hidden="true" tabindex="-1"></a>    plot <span class="op">=</span> axes[idx]</span>
+<span id="cb54-31"><a href="#cb54-31" aria-hidden="true" tabindex="-1"></a>    plot.scatter(data<span class="op">=</span>df_pca, x<span class="op">=</span><span class="st">'PC1'</span>, y<span class="op">=</span><span class="st">'PC2'</span>, c<span class="op">=</span>df_pca[<span class="st">'cluster'</span>], cmap<span class="op">=</span>cmap, s<span class="op">=</span><span class="dv">40</span>, alpha<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb54-32"><a href="#cb54-32" aria-hidden="true" tabindex="-1"></a>    centers <span class="op">=</span> kmeans.cluster_centers_</span>
+<span id="cb54-33"><a href="#cb54-33" aria-hidden="true" tabindex="-1"></a>    plot.scatter(centers[:,<span class="dv">0</span>], centers[:,<span class="dv">1</span>], c<span class="op">=</span><span class="st">'black'</span>, s<span class="op">=</span><span class="dv">100</span>, marker<span class="op">=</span><span class="st">'X'</span>, label<span class="op">=</span><span class="st">'centroids'</span>)</span>
+<span id="cb54-34"><a href="#cb54-34" aria-hidden="true" tabindex="-1"></a>    plot.set_title(<span class="ss">f'</span><span class="sc">{</span>career_stats[idx]<span class="sc">}</span><span class="ss"> — expl.var: </span><span class="sc">{</span>model<span class="sc">.</span>explained_variance_ratio_<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:.2f}</span><span class="ss">'</span>)</span>
+<span id="cb54-35"><a href="#cb54-35" aria-hidden="true" tabindex="-1"></a>    plot.set_xlabel(<span class="st">'PC1'</span>)<span class="op">;</span> plt.ylabel(<span class="st">'PC2'</span>)</span>
+<span id="cb54-36"><a href="#cb54-36" aria-hidden="true" tabindex="-1"></a>    plot.legend(bbox_to_anchor<span class="op">=</span>(<span class="fl">1.05</span>,<span class="dv">1</span>), loc<span class="op">=</span><span class="st">'upper left'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-47-output-1.png" width="2001" height="1268" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>This figure shows that the principal components explain anywhere from 41% to 79% of the total variation within the spreadsheets. While lower sums leave room for improvement, the majority of the dimensionality reductions adequately preserve the information in each sheet.</p>
+<div id="130694f9" class="cell" data-execution_count="47">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>pc1_list <span class="op">=</span> []</span>
+<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a>pc2_list <span class="op">=</span> []</span>
+<span id="cb55-3"><a href="#cb55-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> pc1, pc2 <span class="kw">in</span> evrs:</span>
+<span id="cb55-4"><a href="#cb55-4" aria-hidden="true" tabindex="-1"></a>    pc1_list.append(pc1)</span>
+<span id="cb55-5"><a href="#cb55-5" aria-hidden="true" tabindex="-1"></a>    pc2_list.append(pc2)</span>
+<span id="cb55-6"><a href="#cb55-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb55-7"><a href="#cb55-7" aria-hidden="true" tabindex="-1"></a>total <span class="op">=</span> np.array(pc1_list) <span class="op">+</span> np.array(pc2_list)</span>
+<span id="cb55-8"><a href="#cb55-8" aria-hidden="true" tabindex="-1"></a>total.sort()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div id="daa94d89" class="cell" data-execution_count="48">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>evr_index <span class="op">=</span> career_stats</span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a>evr_index.remove(<span class="st">'Career_Stats_Offensive_Line.csv'</span>)</span>
+<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a>evr_df <span class="op">=</span> pd.DataFrame({<span class="st">'PC1'</span>: pc1_list, <span class="st">'PC2'</span>: pc2_list}, index<span class="op">=</span>career_stats)</span>
+<span id="cb56-4"><a href="#cb56-4" aria-hidden="true" tabindex="-1"></a>evr_df[<span class="st">'sum'</span>] <span class="op">=</span> evr_df[<span class="st">'PC1'</span>] <span class="op">+</span> evr_df[<span class="st">'PC2'</span>]</span>
+<span id="cb56-5"><a href="#cb56-5" aria-hidden="true" tabindex="-1"></a>evr_df.sort_values(<span class="st">'sum'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display" data-execution_count="48">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">PC1</th>
+<th data-quarto-table-cell-role="th">PC2</th>
+<th data-quarto-table-cell-role="th">sum</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Career_Stats_Rushing.csv</th>
+<td>0.230416</td>
+<td>0.185200</td>
+<td>0.415616</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Career_Stats_Passing.csv</th>
+<td>0.556942</td>
+<td>0.113127</td>
+<td>0.670069</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Career_Stats_Kick_Return.csv</th>
+<td>0.562146</td>
+<td>0.111143</td>
+<td>0.673289</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Career_Stats_Receiving.csv</th>
+<td>0.458575</td>
+<td>0.217648</td>
+<td>0.676222</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Career_Stats_Punting.csv</th>
+<td>0.589772</td>
+<td>0.130195</td>
+<td>0.719967</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Career_Stats_Field_Goal_Kickers.csv</th>
+<td>0.636161</td>
+<td>0.104364</td>
+<td>0.740525</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Career_Stats_Kickoff.csv</th>
+<td>0.667828</td>
+<td>0.093267</td>
+<td>0.761095</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Career_Stats_Punt_Return.csv</th>
+<td>0.666480</td>
+<td>0.109550</td>
+<td>0.776030</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Career_Stats_Fumbles.csv</th>
+<td>0.646604</td>
+<td>0.132949</td>
+<td>0.779553</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">Career_Stats_Defensive.csv</th>
+<td>0.707952</td>
+<td>0.084044</td>
+<td>0.791995</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="5955a156" class="cell" data-execution_count="49">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>sorted_evr <span class="op">=</span> evr_df.sort_values(<span class="st">'sum'</span>)</span>
+<span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-3"><a href="#cb57-3" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">10</span>, <span class="dv">8</span>))</span>
+<span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a>ax.barh(sorted_evr.index, sorted_evr[<span class="st">'PC1'</span>], label<span class="op">=</span><span class="st">'PC1'</span>, color<span class="op">=</span><span class="st">'steelblue'</span>)</span>
+<span id="cb57-5"><a href="#cb57-5" aria-hidden="true" tabindex="-1"></a>ax.barh(sorted_evr.index, sorted_evr[<span class="st">'PC2'</span>], left<span class="op">=</span>sorted_evr[<span class="st">'PC1'</span>], label<span class="op">=</span><span class="st">'PC2'</span>, color<span class="op">=</span><span class="st">'lightcoral'</span>)</span>
+<span id="cb57-6"><a href="#cb57-6" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">'Explained Variance Ratio'</span>)</span>
+<span id="cb57-7"><a href="#cb57-7" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">'PCA Explained Variance by Dataset'</span>, fontweight<span class="op">=</span><span class="st">'bold'</span>)</span>
+<span id="cb57-8"><a href="#cb57-8" aria-hidden="true" tabindex="-1"></a>ax.axvline(x<span class="op">=</span><span class="fl">0.7</span>, color<span class="op">=</span><span class="st">'red'</span>, linestyle<span class="op">=</span><span class="st">'--'</span>, linewidth<span class="op">=</span><span class="dv">1</span>, alpha<span class="op">=</span><span class="fl">0.7</span>, label<span class="op">=</span><span class="st">'70% threshold'</span>)</span>
+<span id="cb57-9"><a href="#cb57-9" aria-hidden="true" tabindex="-1"></a>ax.legend()</span>
+<span id="cb57-10"><a href="#cb57-10" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb57-11"><a href="#cb57-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="SCOTT_BERNARD_files/figure-html/cell-50-output-1.png" width="945" height="751" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

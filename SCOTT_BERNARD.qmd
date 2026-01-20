@@ -1,0 +1,836 @@
+---
+title: Professional Impact of Mid-Career Team Transition
+jupyter: python3
+code-fold: true
+output-file: index.html
+author: BMS
+affiliation: Villanova University
+---
+
+
+
+Prerequisite Packages
+
+```{bash}
+#| echo: false
+!pip install numpy
+!pip install pandas
+!pip install seaborn
+!pip install matplotlib
+!pip install scikit-learn
+```
+
+Prerequisite imports
+
+```{python}
+import os
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+sns.set_theme()
+
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import KMeans
+```
+
+## Data Collection
+
+Data should be saved in a directory called `data` at the same level as this notebook. If it is saved elsewhere, change `DATA_PATH`.
+
+Find this notebook's data on Kaggle at the following link: [https://www.kaggle.com/datasets/kendallgillies/nflstatistics](https://www.kaggle.com/datasets/kendallgillies/nflstatistics).
+
+```{python}
+DATA_PATH = os.path.join(os.getcwd(), "data")
+```
+
+```{python}
+spreadsheets = [dir for dir in os.listdir(DATA_PATH) if '.csv' in dir]
+```
+
+```{python}
+career_stats = [sheet for sheet in spreadsheets if 'Career' in sheet]
+```
+
+```{python}
+game_stats = [sheet for sheet in spreadsheets if 'Game' in sheet]
+```
+
+## Data Cleaning
+
+Team names need to be modernized. The following group of code cells accomplishes this.
+
+```{python}
+buf = ['Buffalo Bills', 'Buffalo Bisons']
+mia = ['Miami Dolphins']
+ne = ['Boston Bulldogs', 'Boston Patriots', 'New England Patriots']
+nyj = ['New York Titans', 'New York Jets']
+bal = ['Baltimore Ravens']
+cin = ['Cincinnati Bengals']
+cle = ['Cleveland Browns']
+pit = ['Pittsburgh Pirates', 'Pittsburgh Steelers', 'Phil-Pitt Combine', 'Card-Pitt Combine'] # The merger was their owner's idea
+hou = ['Houston Texans']
+ind = ['Miami Seahawks', 'Baltimore Colts', 'Indianapolis Colts']
+jax = ['Jacksonville Jaguars']
+ten = ['Houston Oilers', 'Tennessee Oilers', 'Tennessee Titans']
+den = ['Denver Broncos']
+kc = ['Boston Yanks', 'Brooklyn Dodgers', 'Brooklyn Tigers', 'New York Bulldogs', 'New York Yankees', 'New York Yanks', 'Dallas Texans', 'Kansas City Chiefs']
+lv = ['Oakland Raiders', 'Las Vegas Raiders', 'Los Angeles Raiders']
+lac = ['Los Angeles Chargers', 'San Diego Chargers']
+dal = ['Dallas Cowboys']
+nyg = ['Detroit Wolverines', 'New York Giants']
+phi = ['Minneapolis Red Jackets', 'Frankford Yellow Jackets', 'Philadelphia Eagles']
+was = ['Newark Tornadoes', 'Duluth Eskimos', 'Cleveland Indians', 'Boston Braves', 'Boston Redskins', 'Washington Redskins', 'Washington Football Team', 'Washington Commanders']
+chi = ['Chicago Bears']
+det = ['Portsmouth Spartans', 'Detriot Lions']
+gb = ['Green Bay Packers']
+min = ['Minesota Vikings']
+atl = ['Atlanta Falcons']
+car = ['Carolina Panthers']
+no = ['New Orelans Saints']
+tb = ['Tampa Bay Buccaneers']
+ari = ['Chicago Cardinals', 'St. Louis Cardinals', 'Phoenix Cardinals', 'Arizona Cardinals']
+lar = ['Los Angeles Dons', 'Cleveland Rams', 'Los Angeles Rams', 'St.Louis Rams']
+sf = ['San Francisco 49ers']
+sea = ['Seattle Seahawks']
+
+teams_hist = {
+    "buf": buf,
+    "mia": mia,
+    "ne": ne,
+    "nyj": nyj,
+    "bal": bal,
+    "cin": cin,
+    "cle": cle,
+    "pit": pit,
+    "hou": hou,
+    "ind": ind,
+    "jax": jax,
+    "ten": ten,
+    "den": den,
+    "kc": kc,
+    "lv": lv,
+    "lac": lac,
+    "dal": dal,
+    "nyg": nyg,
+    "phi": phi,
+    "was": was,
+    "chi": chi,
+    "det": det,
+    "gb": gb,
+    "min": min,
+    "atl": atl,
+    "car": car,
+    "no": no,
+    "tb": tb,
+    "ari": ari,
+    "lar": lar,
+    "sf": sf,
+    "sea": sea
+}
+nfl_teams = {
+    "ari": "Arizona Cardinals",
+    "atl": "Atlanta Falcons",
+    "bal": "Baltimore Ravens",
+    "buf": "Buffalo Bills",
+    "car": "Carolina Panthers",
+    "chi": "Chicago Bears",
+    "cin": "Cincinnati Bengals",
+    "cle": "Cleveland Browns",
+    "dal": "Dallas Cowboys",
+    "den": "Denver Broncos",
+    "det": "Detroit Lions",
+    "gb": "Green Bay Packers",
+    "hou": "Houston Texans",
+    "ind": "Indianapolis Colts",
+    "jax": "Jacksonville Jaguars",
+    "kc": "Kansas City Chiefs",
+    "lv": "Las Vegas Raiders",
+    "lac": "Los Angeles Chargers",
+    "lar": "Los Angeles Rams",
+    "mia": "Miami Dolphins",
+    "min": "Minnesota Vikings",
+    "ne": "New England Patriots",
+    "no": "New Orleans Saints",
+    "nyg": "New York Giants",
+    "nyj": "New York Jets",
+    "phi": "Philadelphia Eagles",
+    "pit": "Pittsburgh Steelers",
+    "sea": "Seattle Seahawks",
+    "sf": "San Francisco 49ers",
+    "tb": "Tampa Bay Buccaneers",
+    "ten": "Tennessee Titans",
+    "was": "Washington Commanders"
+}
+
+# folded/defunct teams
+rii = ['Rock Island Independents']
+chr = ['Chicago Rockets']
+psr = ['Providence Steam Roller']
+slg = ['Cincinnati Reds', 'St. Louis Gunners']
+sis = ['Staten Island Stapletons']
+
+defunct = {
+    "rii": rii,
+    "chr": chr,
+    "psr": psr,
+    "slg": slg,
+    "sis": sis
+}
+```
+
+```{python}
+def modernize(team):
+    for name, hist in teams_hist.items():
+        if team in hist:
+            return nfl_teams[name]
+    for name, hist in defunct.items():
+        if team in hist:
+            return pd.NA
+    return team
+```
+
+This function applies the modernization function to the given DataFrame, then computes the number of teams a player has played for. Once it has that number, it creates a boolean column, `Transferred`, which marks players that have played for more than one team as `True` and `False` otherwise.
+
+```{python}
+def clean_career_stats(df: pd.DataFrame):
+    "Modify the provided DataFrame to include columns which will be used for analysis."
+    
+    # Update all team names to modern-day names
+    df['Team'] = df['Team'].apply(modernize)
+    df = df.dropna(subset=['Team'])
+
+    # Create a new column incicating the number of years a player played
+    yrs_played = df['Player Id'].value_counts().rename('Years Played')
+    df = df.join(yrs_played, on='Player Id')
+
+    # Create a new column indicating the number of teams a player played for
+    num_teams = df.groupby('Player Id')['Team'].nunique().rename('Number Teams')
+    df = df.join(num_teams, on='Player Id')
+
+    # Create a boolean column indicating whether the number of teams they played on is 1 or >1
+    df['Transferred'] = df['Number Teams'] > 1
+
+    return df
+```
+
+This cell combines all the players from each career statistics sheet, preparing the data in a format which can answer the following research question.
+
+```{python}
+combined_career = pd.read_csv(os.path.join(DATA_PATH, "Basic_Stats.csv"))[['Player Id', 'Position']]
+combined_career[['Years Played', 'Number Teams']] = 0
+combined_career['Transferred'] = False
+
+for sheet in career_stats:
+    df = pd.read_csv(os.path.join(DATA_PATH, sheet))
+    df = clean_career_stats(df)
+    combined_career = pd.concat([combined_career, df[['Player Id', 'Position', 'Team', 'Years Played', 'Number Teams', 'Transferred']]])
+```
+
+## Data Analysis
+
+### Overall Summary
+
+The data analysis will focus on the Basic_Stats.csv sheet because every sheet in the dataset relates back to each individual player. This sheet is the most concise sheet to analyze because it does have duplicate players. An additional motivation for choosing this sheet relates back to the original research questions, which are all centered around the players as individuals, and not primarily focused on figuring out specific statistics which makes any given player more or less likely to be involved in a transaction.
+
+```{python}
+basic = pd.read_csv(os.path.join(DATA_PATH, 'Basic_Stats.csv'))
+basic.info()
+```
+
+This output shows the sixteen columns of the dataframe, with age, height, and weight, all of numeric type. The Years Played column is originally an object but was cleaned and converted to an integer for ease of use. Every other column is a string value, depicting a name of a person or location. Figure 1 shows further information about the numeric columns of the dataset.
+
+```{python}
+basic.describe()
+```
+
+As with all data, there are some values which are outliers and need to be handled to derive meaningful insights. Those outliers will be handled accordingly with the following code.
+
+```{python}
+basic = basic[basic['Age'] <= 200]
+```
+
+### Group Analysis
+
+The grouping which will be used throughout this paper is grouping players by the position they play. The primary motivation behind this decision comes from the fact that each position on a NFL football team is vastly different from every other one, and every position has unique requirements and constraints. To illustrate the impact a player’s position has on their biometrics, Figure 2 groups each player by their position and shows the mean value of each attribute.
+
+```{python}
+std_by_pos = basic[['Position', 'Age', 'Height (inches)', 'Weight (lbs)']].groupby(['Position']).std()
+
+fig, axes = plt.subplots(1, 3, figsize=(20, 5))
+
+for idx, col in enumerate(std_by_pos.columns):
+    axes[idx].bar(std_by_pos.index, std_by_pos[col], color='steelblue', alpha=0.7)
+    axes[idx].set_title(f'Std Dev of {col}', fontweight='bold')
+    axes[idx].set_xlabel('Position')
+    axes[idx].set_ylabel('Standard Deviation')
+    axes[idx].tick_params(axis='x', rotation=45)
+
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+mean_by_pos = basic[['Position', 'Age', 'Height (inches)', 'Weight (lbs)']].groupby(['Position']).mean()
+
+fig, axes = plt.subplots(1, 3, figsize=(20, 5))
+
+for idx, col in enumerate(mean_by_pos.columns):
+    axes[idx].bar(mean_by_pos.index, mean_by_pos[col], color='steelblue', alpha=0.7)
+    axes[idx].set_title(f'Mean {col}', fontweight='bold')
+    axes[idx].set_xlabel('Position')
+    axes[idx].set_ylabel('Mean')
+    axes[idx].tick_params(axis='x', rotation=45)
+
+plt.tight_layout()
+plt.show()
+```
+
+Figure 3 groups each player by position and graphs a kernel density estimate plot for the occurrences of each player’s weight.
+
+```{python}
+groups = basic.groupby('Position')['Weight (lbs)']
+
+fig, ax = plt.subplots(figsize=(12, 7))
+
+for pos, weights in groups:
+    sns.kdeplot(weights, fill=False, ax=ax)
+    
+    # Get the last plotted line
+    last_line = ax.get_lines()[-1]
+    xdata = last_line.get_xdata()
+    ydata = last_line.get_ydata()
+    
+    # Find the peak and add label there
+    max_idx = ydata.argmax()
+    ax.text(xdata[max_idx], ydata[max_idx], pos, 
+            verticalalignment='bottom', fontsize=9, 
+            bbox=dict(boxstyle='round,pad=0.3', facecolor='white', alpha=0.7))
+
+ax.set_xlabel('Weight (lbs)')
+ax.set_ylabel('Density')
+plt.tight_layout()
+plt.show()
+```
+
+### Time Series Analysis
+
+A common observation about the game of football is that trends change over time. As athletes grow their skills, strength coaches train them harder, position coaches conjure more elaborate schemes and plays, and as the rules of the game evolve, trends in specific metrics can be seen throughout the league’s storied history. To explore statistics regarding on-field decisions, two new dataframes will have to be created. The files Game_Logs_Runningback.csv and Game_Logs_Quarterback.csv are converted to dataframes, and analyzed for attempted plays. An attempted play is evidence that a player or coach decided to pursue a certain approach for scoring, regardless of outcome. Over time, many analysts have noticed that modern-day quarterbacks are initiating passes at an increasing rate, while attempted rushes on the ground are falling. While there are a myriad of supposed reasons explaining these trends, the only relevant fact for this paper is the existence of these trends. Figure 4 shows two statistics which have been impacted by changing trends: attempted passes and attempted rushes.
+
+```{python}
+passing = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Passing.csv'))
+```
+
+```{python}
+passing['Passes Attempted'] = passing['Passes Attempted'].replace('--', pd.NA)
+passing['Passes Attempted'] = pd.to_numeric(passing['Passes Attempted'], errors='coerce')
+passing = passing.dropna(subset=['Passes Attempted'])
+passing['Passes Attempted'] = passing['Passes Attempted'].astype(int)
+```
+
+```{python}
+groups = passing.groupby('Year')['Passes Attempted'].mean()
+plt.plot(groups)
+plt.title("Average Number of Passes Attempted Over Time")
+plt.xlabel("Year")
+plt.ylabel("Average Number of Passes Attempted")
+```
+
+```{python}
+rushing = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Runningback.csv'))
+```
+
+```{python}
+rushing['Rushing Attempts'] = rushing['Rushing Attempts'].replace('--', pd.NA)
+rushing['Rushing Attempts'] = pd.to_numeric(rushing['Rushing Attempts'], errors='coerce')
+rushing = rushing.dropna(subset=['Rushing Attempts'])
+rushing['Rushing Attempts'] = rushing['Rushing Attempts'].astype(int)
+```
+
+```{python}
+groups = rushing.groupby('Year')['Rushing Attempts'].mean()
+plt.plot(groups)
+plt.title("Average Number of Rushing Attempts Over Time")
+plt.xlabel("Year")
+plt.ylabel("Average Number of Rushing Attempts")
+```
+
+### Visualization of Distributions
+
+To get a comprehensive understanding of the numeric variables of a dataset, several tools are available for developers to easily visualize these relationships. In as few as two lines of Python, we read a .csv file and saved it as a pandas dataframe, then graphed each numeric variable with respect to every other numeric variable. In the case a variable is plotted against itself (along the main diagonal), a histogram is plotted. Figure 5 shows the pairplot for the Basic_Stats.csv file.
+
+```{python}
+sns.pairplot(basic.drop(columns=['Number']))
+```
+
+### Research Question 3: How does transitioning teams impact the length of a player’s career as a professional athlete?
+
+Discussion regarding player trades up to this point have been optimistic for the player, there is another group of “veterans” who have been in the league for a considerable number of years (the number varies by position), who go from team to team as they age and their professional career sunsets. While this trend is most prominent amongst athletes who play the quarterback position, it can be seen across every position on both offense and defense. Similar to the previous questions, there have not been many efforts to quantify how much longer a player remains in the NFL if they decide to move to various teams, instead of staying with one team.
+
+```{python}
+C_career,CB_career,DB_career,DE_career,DL_career,DT_career,FB_career,FS_career,G_career,ILB_career,K_career,LB_career,LS_career,MLB_career,NT_career,OG_career,OL_career,OLB_career,OT_career,P_career,QB_career,RB_career,SAF_career,SS_career,T_career,TE_career,WR_career = combined_career.groupby('Position')
+pos_career = [C_career,CB_career,DB_career,DE_career,DL_career,DT_career,FB_career,FS_career,G_career,ILB_career,K_career,LB_career,LS_career,MLB_career,NT_career,OG_career,OL_career,OLB_career,OT_career,P_career,QB_career,RB_career,SAF_career,SS_career,T_career,TE_career,WR_career]
+```
+
+This function displays plots that answer RQ 3.
+
+```{python}
+def plot_rq3(df, position="", ax=None):
+    if ax is None:
+        ax = plt.gca()
+
+    sns.boxplot(df, x='Transferred', y='Years Played', ax=ax)
+    ax.set_title(position)
+    ax.set_xlabel('Player Involved in a Transaction')
+    ax.set_ylabel('Length of Career (years)')
+
+    return ax
+```
+
+```{python}
+fig, axs = plt.subplots(5,6, figsize=(18,12), sharey=True ,sharex=True)
+axs = axs.flatten()
+
+for idx, (pos, pos_df) in enumerate(pos_career):
+    plot_rq3(pos_df, pos, axs[idx])
+
+    if idx % 6 != 0:
+        axs[idx].set_ylabel("")
+```
+
+The following dataframe shows the differences between the means of every boxplot.
+
+```{python}
+pos_yrs_df = combined_career.groupby(['Position', 'Transferred'])['Years Played'].mean().unstack()
+pos_yrs_df['diff'] = pos_yrs_df[True] - pos_yrs_df[False]
+
+fig, ax = plt.subplots()
+pos_yrs_df['diff'].sort_values().plot(kind='barh', ax=ax, color='steelblue')
+ax.set_xlabel('Difference in Years Played (Transferred - Not Transferred)')
+ax.set_ylabel('Position')
+ax.set_title('Impact of Team Transition on Career Length by Position', fontweight='bold')
+ax.axvline(x=0, color='red', linestyle='--', linewidth=1, alpha=0.7)
+plt.tight_layout()
+plt.show()
+```
+
+### Research Questions 1 and 2
+
+These two questions are combined because after answering RQ1, it was trivial to answer RQ2. The only necessary modification to the code was to change the column header from the attribute representing the numer of regular season games started to the attribute representing the number of postseason games started. In this section, the same code will answer both questions.
+
+To answer RQ1 and RQ2, we can use Game_Logs data to see how many games each player has played in throughout their career. The simplest way to visualize the relationship between the number of games a player has participated in, and whether they have been traded to another team is a boxplot. Figure 6 shows two differences, one is the difference between the number of regular season games started between players who have (not) played for more than one team. The other is the difference between the number of postseason games started between players who have (not) played for more than one team. These results suggest that playing for more than one team throughout one’s NFL career has a positive impact on the number of games a player. This supports the theory that when a player gets traded to a new team, the new team has a specific need which is ready to be filled by the incoming player. However, this is not necessarily true for the number of postseason games a player plays. One potential explanation for this discrepancy could come from the fact that multiple aspects of a team need to be strong to be successful in the postseason, and it’s very unlikely a single player acquisition will determine whether a team wins a super bowl or not.
+
+#### Research Question 1: How does transitioning teams impact the number of games a player starts?
+
+Teams frequently find themselves in the position of having a specific skill or position which they feel their current roster cannot fulfill to a satisfactory degree. To acquire a player currently rostered on another team, a significant upfront investment is typically made, as the trade is actively removing talent from another team. However, teams have other motivations for making an acquisition, from bolstering their supporting lineup of players (in case their flagship or starting player gets injured) to taking advantage of a lucky opportunity. Anecdotal evidence suggests that players have a more impactful role on their new teams, but not many analysts have quantified this impact.
+
+#### Research Question 2: How does transitioning teams impact the number of seasons a player plays in the post-season?
+
+Teams occasionally find themselves in a scenario where they possess all the talented players and intelligent coaches they need to win the super bowl, less one or two people. Some teams might look at their circumstances and realize that they won’t have many opportunities in the future to try to win the super bowl with the same team, mainly due to contract expiration dates and the league-standard salary cap. In these scenarios, teams may heavily invest in a player or two as part of their “all-in year”, sacrificing future prospects and talent acquisition in hopes of getting the payoff of winning the super bowl that year. While some recent transactions amongst teams have put this impact on full display, most transactions are largely inconsequential to a team’s overall performance.
+
+```{python}
+def clean_game_stats(df: pd.DataFrame):
+    df['Games Started'] = df['Games Started'].replace("--", pd.NA)
+    df = df.dropna(subset=['Games Started'])
+    df['Games Started'] = df['Games Started'].apply(lambda x: bool(int(x)))
+    num_games_started = df.groupby('Player Id')['Games Started'].sum().rename('Num Games Started')
+    df = df.join(num_games_started, on='Player Id')
+    df['Is Postseason'] = df['Season'].apply(lambda x: x == 'Postseason')
+    num_postseason = df.groupby('Player Id')['Is Postseason'].sum().rename('Num Postseason')
+    df = df.join(num_postseason, on='Player Id')
+    return df
+```
+
+```{python}
+combined_game = pd.read_csv(os.path.join(DATA_PATH, "Basic_Stats.csv"))[['Player Id', 'Position']]
+combined_game[['Games Started', 'Num Games Started']] = None
+for sheet in game_stats:
+    df = pd.read_csv(os.path.join(DATA_PATH, sheet))
+    df = clean_game_stats(df)
+    combined_game = pd.concat([combined_game, df[['Player Id', 'Position', 'Games Started', 'Num Games Started', 'Is Postseason', 'Num Postseason']]])
+```
+
+```{python}
+C_game,CB_game,DB_game,DE_game,DL_game,DT_game,FB_game,FS_game,G_game,ILB_game,K_game,LB_game,LS_game,MLB_game,NT_game,OG_game,OL_game,OLB_game,OT_game,P_game,QB_game,RB_game,SAF_game,SS_game,T_game,TE_game,WR_game = combined_game.groupby('Position')
+pos_game = [C_game,CB_game,DB_game,DE_game,DL_game,DT_game,FB_game,FS_game,G_game,ILB_game,K_game,LB_game,LS_game,MLB_game,NT_game,OG_game,OL_game,OLB_game,OT_game,P_game,QB_game,RB_game,SAF_game,SS_game,T_game,TE_game,WR_game]
+```
+
+```{python}
+def plot_rq1(df, pos, ax=None):
+    if ax is None:
+        ax = plt.gca()
+
+    df['Player Id'] = df['Player Id'].astype(str)
+    combined_career['Player Id'] = combined_career['Player Id'].astype(str)
+    game_started = df.merge(
+        combined_career[['Player Id', 'Transferred']],
+        on='Player Id',
+        how='left'
+    )
+
+    sns.boxplot(game_started, x='Transferred', y='Num Games Started', ax=ax)
+    ax.set_title(f'Regular Games as {pos}')
+    ax.set_xlabel('Player Involved in a Transaction')
+    ax.set_ylabel('Number of Games Started')
+
+    return ax
+```
+
+```{python}
+def plot_rq2(df, pos, ax=None):
+    if ax is None:
+        ax = plt.gca()
+
+    df['Player Id'] = df['Player Id'].astype(str)
+    combined_career['Player Id'] = combined_career['Player Id'].astype(str)
+    game_started = df.merge(
+        combined_career[['Player Id', 'Transferred']],
+        on='Player Id',
+        how='left'
+    )
+
+    sns.boxplot(game_started, x='Transferred', y='Num Postseason', ax=ax)
+    ax.set_title(f'Postseason Games as {pos}')
+    ax.set_xlabel('Player Involved in a Transaction')
+    ax.set_ylabel('Number of Postseason Games Played')
+
+    return ax
+```
+
+The `DL` position is ommitted due to the lack of necessary data to make proper analysis.
+
+```{python}
+positions = [(pos, df) for pos, df in pos_game if pos != "DL"]
+
+fig1, axs1 = plt.subplots(5, 6, figsize=(18, 12), sharey=True, sharex=True)
+axs1 = axs1.flatten()
+
+for idx, (pos, pos_df) in enumerate(positions):
+    plot_rq1(pos_df, pos, ax=axs1[idx])
+
+plt.tight_layout()
+plt.show()
+```
+
+```{python}
+positions = [(pos, df) for pos, df in pos_game if pos != "DL"]
+
+fig2, axs2 = plt.subplots(5, 6, figsize=(18, 12), sharey=True, sharex=True)
+axs2 = axs2.flatten()
+
+for idx, (pos, pos_df) in enumerate(positions):
+    plot_rq2(pos_df, pos, ax=axs2[idx])
+
+plt.tight_layout()
+plt.show()
+```
+
+The following dataframe reports all relevant numeric values presented in the boxplots. The data is grouped by `Position`, then `Transferred` to illustrate the differences between the average number of regular season and postseason games started.
+
+```{python}
+rq_1_2_df = combined_game.merge(
+    combined_career[['Player Id', 'Transferred']],
+    on='Player Id',
+    how='left'
+)
+```
+
+```{python}
+rq_1_2_df = rq_1_2_df[['Transferred', 'Position', 'Num Games Started', 'Num Postseason']].dropna()
+
+# compute means per Position for each Transferred value (Series indexed by Position)
+start_T = rq_1_2_df[rq_1_2_df['Transferred'] == True].groupby('Position')['Num Games Started'].mean()
+start_F = rq_1_2_df[rq_1_2_df['Transferred'] == False].groupby('Position')['Num Games Started'].mean()
+
+post_T = rq_1_2_df[rq_1_2_df['Transferred'] == True].groupby('Position')['Num Postseason'].mean()
+post_F = rq_1_2_df[rq_1_2_df['Transferred'] == False].groupby('Position')['Num Postseason'].mean()
+
+# subtract (aligns by Position); optionally fill missing with 0 or keep NaN to indicate missing group
+started_diff_by_pos = start_T.subtract(start_F)            # keep NaN if either missing
+postseason_diff_by_pos = post_T.subtract(post_F)
+
+# map the per-position diff back to each row
+rq_1_2_df['Started diff'] = rq_1_2_df['Position'].map(started_diff_by_pos)
+rq_1_2_df['Postseason diff'] = rq_1_2_df['Position'].map(postseason_diff_by_pos)
+
+rq_1_2_df.groupby(['Position', 'Transferred'])[['Num Games Started', 'Num Postseason', 'Started diff', 'Postseason diff']].mean()
+```
+
+```{python}
+summary_df = rq_1_2_df.groupby(['Position', 'Transferred'])[['Num Games Started', 'Num Postseason']].mean().unstack()
+
+fig, axes = plt.subplots(1, 2, figsize=(14, 6))
+
+summary_df['Num Games Started'].plot(kind='bar', ax=axes[0], color=['lightcoral', 'lightgreen'])
+axes[0].set_title('Regular Season Games Started by Position', fontweight='bold')
+axes[0].set_xlabel('Position')
+axes[0].set_ylabel('Average Games Started')
+axes[0].legend(['Not Transferred', 'Transferred'])
+axes[0].tick_params(axis='x', rotation=45)
+
+summary_df['Num Postseason'].plot(kind='bar', ax=axes[1], color=['lightcoral', 'lightgreen'])
+axes[1].set_title('Postseason Games by Position', fontweight='bold')
+axes[1].set_xlabel('Position')
+axes[1].set_ylabel('Average Postseason Games')
+axes[1].legend(['Not Transferred', 'Transferred'])
+axes[1].tick_params(axis='x', rotation=45)
+
+plt.tight_layout()
+plt.show()
+```
+
+## Supervised ML
+
+The supervised task we decided to use is the random forest classifier. The primary motivation for this decision comes from the fact that the datasets we analyze contain ordinal, nominal, and numeric values. These columns all contain information which could be pertinent to determining whether a player was involved in a transaction, and could not be manually eliminated. This approach will answer RQ4, because a random forest classifier can assign a numeric value of importance to each feature of the dataset, allowing us to easily interpret which features have the greatest impact on the number of teams a player plays for throughout their career.
+
+We decided to use a random forest classifier for the supervised machine learning component of this course due to the ordinal, nominal, and numeric attributes each relevant spreadsheet in the dataset contains. The relevant spreadsheet used to answer RQ4 are all of the Game_Logs files. Each spreadsheet underwent the cleaning and modernizing described in the data description section. One additional modification the data underwent was the addition of the Transferred column previously observed in the data analysis section. That column is true when the player has played for more than one team, and false otherwise. One potential issue with this column is that it does not make the distinction between transactions initiated by the organization or by the player. Players have contracts with teams which will expire, allowing them to negotiate with other teams and go to different teams if they so desire. 
+
+```{python}
+game_RB = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Runningback.csv'))
+game_P = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Punters.csv'))
+game_K = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Kickers.csv'))
+game_OL = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Offensive_Line.csv'))
+game_WRTE = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Quarterback.csv'))
+game_QB = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Wide_Receiver_and_Tight_End.csv'))
+game_DL = pd.read_csv(os.path.join(DATA_PATH, 'Game_Logs_Quarterback.csv'))
+game_df_list = [game_RB, game_P, game_K, game_WRTE, game_QB, game_DL]
+```
+
+This function cleans a specific column by converting it to a numeric value.
+
+```{python}
+def clean_longest_int_return(x):
+    if type(x) in [int, float, bool]: return x
+    
+    if 'T' in x:
+        return np.float32(x[:-1])
+    else:
+        x = x.replace(',', '')
+        return np.float32(x)
+```
+
+Apply all preprocessing and cleaning to list of Game Logs DataFrames.
+
+```{python}
+for idx, df in enumerate(game_df_list):
+    df = df.merge(
+        combined_career[['Player Id', 'Transferred']],
+        on='Player Id',
+        how='left'
+    )
+    df = df.drop(columns=['Player Id', 'Position', 'Name', 'Year', 'Week','Season', 'Outcome', 'Game Date', 'Home or Away', 'Opponent', 'Score', 'Games Played', 'Games Started'])
+    df = df.replace('--', 0).dropna()
+    df = df.map(clean_longest_int_return)
+    game_df_list[idx] = df
+```
+
+### Research Question 4: What are the most important game performance statistics which influence whether a player is traded or not?
+
+While there are many off-field factors which influence the details of a transaction involving a player, a significant contributor to trade considerations is a player’s on-field performance. Each position on a NFL roster has specific requirements and constraints, meaning there is no “single formula” which could be applied to all players an organization is considering adding to their roster. The NFL combine illustrates this perfectly, as certain players participate in position-specific events which assess their performance for their chosen position. This paper will use supervised learning to determine which specific attributes of a player’s on-field performance have the largest impact on their participation in a transaction, with respect to the position they play.
+
+The following code block creates a graph depicting the most relevant attributes with respect to whether or not a player has played for more than one team. Each plot is specific to one/few positions on the field.
+
+`cms` is a variable which stores the `confusion_matrix` for every single model that was just created.
+
+`crs` is a variable which stores the `classification_report` for every single model that was just created.
+
+```{python}
+feature_rankings = []
+cms = []
+crs = []
+
+from matplotlib.colors import ListedColormap
+cmap = ListedColormap(['blue', 'orange'])
+evrs = []
+n = len(game_df_list)
+cols = 3 # how many plots per row
+rows = (n + cols - 1) // cols  # ceiling division
+
+fig, axes = plt.subplots(rows, cols, figsize=(24, 4*rows))
+axes = axes.flatten()
+
+for idx, df in enumerate(game_df_list):
+    data = df.drop(columns=['Transferred'])
+    target = df['Transferred']
+
+    X_train, X_test, y_train, y_test = train_test_split(data, target, test_size=0.2, random_state=1234)
+
+    model = DecisionTreeClassifier(
+        criterion='gini',
+        max_depth=None,
+        min_samples_split=5,
+        random_state=1234
+    )
+
+    model.fit(X_train, y_train)
+
+    y_pred = model.predict(X_test)
+
+    importances = zip(data.columns, model.feature_importances_) # associate each importance with respective feature name
+    most_important = sorted(importances, key=lambda x: x[1], reverse=True) # sort zip object by 2nd element
+    important_features, important_values = zip(*most_important) # unpack zip object into two sorted lists for matplotlib
+
+    plot = axes[idx]
+    plot.barh(important_features, important_values, color='skyblue')
+    plot.set_xlabel('Gini Importance')
+    plot.set_title(f'Feature Importance - {game_stats[idx][:-4]}')
+    plot.invert_yaxis()
+
+    cm = confusion_matrix(y_test, y_pred)
+    cms.append(cm)
+    cr = classification_report(y_test, y_pred)
+    crs.append(cr)
+
+```
+
+```{python}
+print(cms)
+```
+
+```{python}
+print(' '.join(crs))
+```
+
+```{python}
+fig, axes = plt.subplots(2, 3, figsize=(18, 10))
+axes = axes.flatten()
+
+for idx, cm in enumerate(cms):
+    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', ax=axes[idx], 
+                cbar_kws={'label': 'Count'})
+    axes[idx].set_title(f'Confusion Matrix - {game_stats[idx][:-4]}', fontweight='bold')
+    axes[idx].set_xlabel('Predicted')
+    axes[idx].set_ylabel('Actual')
+    axes[idx].set_xticklabels(['Not Transferred', 'Transferred'])
+    axes[idx].set_yticklabels(['Not Transferred', 'Transferred'])
+
+plt.tight_layout()
+plt.show()
+```
+
+## Unsupervised ML
+
+The unsupervised machine learning approach we decided to use in this paper is k-means clustering. K-means was chosen in this paper because it is suitable for creating unlabeled groups from a large dataset. In the NFL, players can be traded for a variety of reasons. We believe it is worthwhile to investigate which specific factors of a player’s on-field performance may have an impact on the number of teams they have played for. Specifically, we would like to investigate RQ5 and use the groupings to try to determine what makes players who have been traded similar.
+
+For the unsupervised learning portion of this project I used k-means grouping to investigate if there were any similarities between those who played on more than one team and those who have not. The spreadsheet group used for this portion of the project is the Career_Stats group, as RQ5 is focused on uncovering hidden relationships between the players’ aggregate season statistics, as opposed to their game-by-game performance. The sheets in the Career_Stats group are: Defensive, Field_Goal_Kickers, Fumbles, Kick_Return, Kickoff, Offensive_Line, Passing, Punt_Return, Punting, Receiving, and Rushing.
+
+Principal Components Analysis (PCA) was used to reduce the number of dimensions of the dataset to two. The motivation behind reducing to two components is for the ease of visualization of the PCA and k-means grouping. The following console output is the explained variance ratios for components 1 and 2, for each sheet in the Career_Stats group.
+
+The clustering algorithm we used to analyze the data after the PCA is k-means clustering. We set the number of target clusters to be 2, as the research question is trying to identify similarities between the group of players that have been traded, or the group of players that have not been traded. Figure 9 shows all instances of k-means clustering for each sheet after its own PCA. The sheet Career_Stats_Offensive_Line.csv is omitted due to the lack of attributes of that sheet.
+
+```{python}
+career_defensive = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Defensive.csv'))
+career_field_goal_kickers = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Field_Goal_Kickers.csv'))
+career_fumbles = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Fumbles.csv'))
+career_kick_return = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Kick_Return.csv'))
+career_kickoff = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Kickoff.csv'))
+# career_offensive_line = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Offensive_Line.csv'))
+career_passing = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Passing.csv'))
+career_punt_return = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Punt_Return.csv'))
+career_punting = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Punting.csv'))
+career_receiving = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Receiving.csv'))
+career_rushing = pd.read_csv(os.path.join(DATA_PATH, 'Career_Stats_Rushing.csv'))
+
+career_df_list = [career_defensive,career_field_goal_kickers,career_fumbles,career_kick_return,career_kickoff,career_passing,career_punt_return,career_punting,career_receiving,career_rushing]
+```
+
+This block performs the necessary preprocessing and cleaning (similar to the `Game_Statistics` group) to prepare the data to answer the following research question.
+
+```{python}
+for idx, df in enumerate(career_df_list):
+    df = df.merge(
+        combined_career[['Player Id', 'Transferred']],
+        on='Player Id',
+        how='left'
+    )
+    df = df.drop(columns=['Player Id', 'Position', 'Name', 'Year', 'Games Played', 'Team'])
+    df = df.replace('--', 0).dropna()
+    df = df.map(clean_longest_int_return)
+    
+    career_df_list[idx] = df
+```
+
+### Research Question 5: What are some attributes, if any, which all traded players have in common?
+
+It is worthwhile to investigate the possibility of players who have played for more than one team in their career all sharing some defining trait or characteristic which would increase their likelihood of being involved in a transaction. There are many factors that all parties involved must be aware of when constructing a trade involving a player. Potential factors include player performance, on- and off-field behavior, composition of departing and receiving team rosters, team management personnel, and team salary constraints. This paper will determine the magnitude of the impact of a player’s on-field performance with respect to their involvement in one or more transactions between teams.
+
+`Career_Stats_Offensive_Line.csv` is omitted because it does not have enough features to perform a principal components analysis.
+
+```{python}
+from matplotlib.colors import ListedColormap
+cmap = ListedColormap(['blue', 'orange'])
+evrs = []
+n = len(career_df_list)
+cols = 3 # how many plots per row
+rows = (n + cols - 1) // cols  # ceiling division
+
+fig, axes = plt.subplots(rows, cols, figsize=(24, 4*rows))
+axes = axes.flatten()
+
+for idx, df in enumerate(career_df_list):
+    data = df.drop(columns=['Transferred'])
+    target = df['Transferred']
+
+    scaler = StandardScaler()
+    data_scaled = scaler.fit_transform(data)
+
+    model = PCA(n_components=2)
+
+    X_pca = model.fit_transform(data_scaled)
+    evr = model.explained_variance_ratio_
+    evrs.append(evr)
+    df_pca = pd.DataFrame(X_pca, columns=['PC1', 'PC2'])
+
+    k = 2  # try different k
+    kmeans = KMeans(n_clusters=k, random_state=1234)
+    df_pca['cluster'] = kmeans.fit_predict(df_pca[['PC1','PC2']])
+
+    # plt.figure(figsize=(8,6))
+    plot = axes[idx]
+    plot.scatter(data=df_pca, x='PC1', y='PC2', c=df_pca['cluster'], cmap=cmap, s=40, alpha=0.8)
+    centers = kmeans.cluster_centers_
+    plot.scatter(centers[:,0], centers[:,1], c='black', s=100, marker='X', label='centroids')
+    plot.set_title(f'{career_stats[idx]} — expl.var: {model.explained_variance_ratio_.sum():.2f}')
+    plot.set_xlabel('PC1'); plt.ylabel('PC2')
+    plot.legend(bbox_to_anchor=(1.05,1), loc='upper left')
+```
+
+This figure shows that the principal components explain anywhere from 41% to 79% of the total variation within the spreadsheets. While lower sums leave room for improvement, the majority of the dimensionality reductions adequately preserve the information in each sheet.
+
+```{python}
+pc1_list = []
+pc2_list = []
+for pc1, pc2 in evrs:
+    pc1_list.append(pc1)
+    pc2_list.append(pc2)
+
+total = np.array(pc1_list) + np.array(pc2_list)
+total.sort()
+```
+
+```{python}
+evr_index = career_stats
+evr_index.remove('Career_Stats_Offensive_Line.csv')
+evr_df = pd.DataFrame({'PC1': pc1_list, 'PC2': pc2_list}, index=career_stats)
+evr_df['sum'] = evr_df['PC1'] + evr_df['PC2']
+evr_df.sort_values('sum')
+```
+
+```{python}
+sorted_evr = evr_df.sort_values('sum')
+
+fig, ax = plt.subplots(figsize=(10, 8))
+ax.barh(sorted_evr.index, sorted_evr['PC1'], label='PC1', color='steelblue')
+ax.barh(sorted_evr.index, sorted_evr['PC2'], left=sorted_evr['PC1'], label='PC2', color='lightcoral')
+ax.set_xlabel('Explained Variance Ratio')
+ax.set_title('PCA Explained Variance by Dataset', fontweight='bold')
+ax.axvline(x=0.7, color='red', linestyle='--', linewidth=1, alpha=0.7, label='70% threshold')
+ax.legend()
+plt.tight_layout()
+plt.show()
+```
+
