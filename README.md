@@ -5,6 +5,10 @@ The goal is to quantify how team transitions affect player performance, career l
 
 ---
 
+## Easy Viewing
+If you would like to skip the setup and see the final rendered version of this project, simply click this link:
+[https://nfl-trade-impact.netlify.app/](https://nfl-trade-impact.netlify.app/)
+
 ## Installation and Setup Instructions
 
 1. **Clone the Repository**  
